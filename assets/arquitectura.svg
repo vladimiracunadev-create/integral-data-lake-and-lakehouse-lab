@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="616" viewBox="0 0 1440 616" role="img" aria-labelledby="title desc">
+  <title id="title">Qué se construye: el recorrido de un dato</title>
+  <desc id="desc">Para cada etapa (Orígenes, Raw, Bronze, Silver, Gold y Consumos) se indica la pregunta que responde, su responsabilidad, el artefacto que deja en disco y el control que aplica. Debajo, la cuarentena de los registros rechazados y los controles transversales.</desc>
+  <defs>
+    <marker id="a" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#52687F"/></marker>
+    <marker id="aq" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#9C3434"/></marker>
+  </defs>
+  <rect width="1440" height="616" rx="18" fill="#F8FAFC"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="24" y="58" font-size="30" font-weight="700" fill="#152B40">Qué se construye</text>
+    <text x="24" y="88" font-size="16.5" fill="#52687F">El recorrido de un dato, etapa por etapa: qué pregunta responde, qué deja en disco y qué se verifica en cada una</text>
+    <path d="M24 108 H1416" stroke="#D7E0EA" stroke-width="1.6"/>
+    <text x="44" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿De dónde viene el dato</text>
+    <text x="44" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">y con qué contrato?</text>
+    <rect x="24" y="196" width="212" height="220" rx="12" fill="#EAF0FC" stroke="#375C99" stroke-width="1.4"/>
+    <rect x="24" y="196" width="7" height="220" rx="3.5" fill="#375C99"/>
+    <text x="44" y="232" font-size="20" font-weight="700" fill="#375C99">Orígenes</text>
+    <text x="44" y="258" font-size="13.5" fill="#21354A">CSV · Excel · API · CDC</text>
+    <text x="44" y="277" font-size="13.5" fill="#21354A">eventos · PDF · geo · logs</text>
+    <path d="M44 294 H216" stroke="#375C99" stroke-width="1" opacity=".4"/>
+    <text x="44" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="44" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">runs/{perfil}/</text>
+    <text x="44" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">sources/</text>
+    <text x="44" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="44" y="395" font-size="12.5" fill="#44586C">Formato, protocolo</text>
+    <text x="44" y="411" font-size="12.5" fill="#44586C">y frecuencia declarados</text>
+    <text x="280" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿Puedo demostrar qué</text>
+    <text x="280" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">recibí exactamente?</text>
+    <rect x="260" y="196" width="212" height="220" rx="12" fill="#EDF1F5" stroke="#7A8CA0" stroke-width="1.4"/>
+    <rect x="260" y="196" width="7" height="220" rx="3.5" fill="#7A8CA0"/>
+    <text x="280" y="232" font-size="20" font-weight="700" fill="#51657A">Raw</text>
+    <text x="280" y="258" font-size="13.5" fill="#21354A">Captura íntegra,</text>
+    <text x="280" y="277" font-size="13.5" fill="#21354A">sin interpretar</text>
+    <path d="M280 294 H452" stroke="#7A8CA0" stroke-width="1" opacity=".4"/>
+    <text x="280" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="280" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">raw/{caso}/</text>
+    <text x="280" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">sha256=…</text>
+    <text x="280" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="280" y="395" font-size="12.5" fill="#44586C">Hash del contenido</text>
+    <text x="280" y="411" font-size="12.5" fill="#44586C">y procedencia</text>
+    <text x="516" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿Qué dice cada registro</text>
+    <text x="516" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">y de dónde salió?</text>
+    <rect x="496" y="196" width="212" height="220" rx="12" fill="#FAEEE2" stroke="#9C552A" stroke-width="1.4"/>
+    <rect x="496" y="196" width="7" height="220" rx="3.5" fill="#9C552A"/>
+    <text x="516" y="232" font-size="20" font-weight="700" fill="#9C552A">Bronze</text>
+    <text x="516" y="258" font-size="13.5" fill="#21354A">Registros interpretados</text>
+    <text x="516" y="277" font-size="13.5" fill="#21354A">con sus metadatos</text>
+    <path d="M516 294 H688" stroke="#9C552A" stroke-width="1" opacity=".4"/>
+    <text x="516" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="516" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">bronze/{caso}/</text>
+    <text x="516" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">records.jsonl</text>
+    <text x="516" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="516" y="395" font-size="12.5" fill="#44586C">Origen, ruta, posición</text>
+    <text x="516" y="411" font-size="12.5" fill="#44586C">y versión</text>
+    <text x="752" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿Cumple el contrato</text>
+    <text x="752" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">que se acordó?</text>
+    <rect x="732" y="196" width="212" height="220" rx="12" fill="#E9EDF2" stroke="#52687F" stroke-width="1.4"/>
+    <rect x="732" y="196" width="7" height="220" rx="3.5" fill="#52687F"/>
+    <text x="752" y="232" font-size="20" font-weight="700" fill="#52687F">Silver</text>
+    <text x="752" y="258" font-size="13.5" fill="#21354A">Tipos, deduplicación</text>
+    <text x="752" y="277" font-size="13.5" fill="#21354A">y validación</text>
+    <path d="M752 294 H924" stroke="#52687F" stroke-width="1" opacity=".4"/>
+    <text x="752" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="752" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">silver/{caso}/</text>
+    <text x="752" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">part.parquet</text>
+    <text x="752" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="752" y="395" font-size="12.5" fill="#44586C">Contrato Arrow;</text>
+    <text x="752" y="411" font-size="12.5" fill="#44586C">lo que falla, se aparta</text>
+    <text x="988" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿Qué pregunta de</text>
+    <text x="988" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">negocio responde?</text>
+    <rect x="968" y="196" width="212" height="220" rx="12" fill="#FFF3CE" stroke="#916810" stroke-width="1.4"/>
+    <rect x="968" y="196" width="7" height="220" rx="3.5" fill="#916810"/>
+    <text x="988" y="232" font-size="20" font-weight="700" fill="#916810">Gold</text>
+    <text x="988" y="258" font-size="13.5" fill="#21354A">Agregación con regla</text>
+    <text x="988" y="277" font-size="13.5" fill="#21354A">y grano declarados</text>
+    <path d="M988 294 H1160" stroke="#916810" stroke-width="1" opacity=".4"/>
+    <text x="988" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="988" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">gold/23-control-</text>
+    <text x="988" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">tower.csv</text>
+    <text x="988" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="988" y="395" font-size="12.5" fill="#44586C">Grano del producto</text>
+    <text x="988" y="411" font-size="12.5" fill="#44586C">y reconciliación</text>
+    <text x="1224" y="148" font-size="13.5" font-style="italic" fill="#6B7F92">¿Quién lo usa y</text>
+    <text x="1224" y="168" font-size="13.5" font-style="italic" fill="#6B7F92">con qué garantía?</text>
+    <rect x="1204" y="196" width="212" height="220" rx="12" fill="#E4F4F0" stroke="#176B63" stroke-width="1.4"/>
+    <rect x="1204" y="196" width="7" height="220" rx="3.5" fill="#176B63"/>
+    <text x="1224" y="232" font-size="20" font-weight="700" fill="#176B63">Consumos</text>
+    <text x="1224" y="258" font-size="13.5" fill="#21354A">BI · DWH · ML · RAG</text>
+    <text x="1224" y="277" font-size="13.5" fill="#21354A">serving · reverse ETL</text>
+    <path d="M1224 294 H1396" stroke="#176B63" stroke-width="1" opacity=".4"/>
+    <text x="1224" y="316" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">DEJA EN DISCO</text>
+    <text x="1224" y="335" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">serving/</text>
+    <text x="1224" y="352" font-family="Consolas, Menlo, monospace" font-size="12" fill="#44586C">gold/*.json</text>
+    <text x="1224" y="376" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#8798A8">VERIFICA</text>
+    <text x="1224" y="395" font-size="12.5" fill="#44586C">Límites declarados:</text>
+    <text x="1224" y="411" font-size="12.5" fill="#44586C">lo simulado, simulado</text>
+    <g stroke="#52687F" stroke-width="2.4" fill="none" marker-end="url(#a)">
+      <path d="M238 306 H256"/>
+      <path d="M474 306 H492"/>
+      <path d="M710 306 H728"/>
+      <path d="M946 306 H964"/>
+      <path d="M1182 306 H1200"/>
+    </g>
+    <g stroke="#9C3434" stroke-width="2.2" stroke-dasharray="5 4" fill="none">
+      <path d="M602 420 V446" marker-end="url(#aq)"/>
+      <path d="M838 420 V446" marker-end="url(#aq)"/>
+    </g>
+    <rect x="24" y="452" width="1392" height="58" rx="10" fill="#FDECEC" stroke="#9C3434" stroke-width="1.4"/>
+    <rect x="24" y="452" width="7" height="58" rx="3.5" fill="#9C3434"/>
+    <text x="48" y="477" font-size="15.5" font-weight="700" fill="#9C3434">Cuarentena — nada se descarta en silencio</text>
+    <text x="48" y="497" font-size="13.5" fill="#6B2424">Cada registro inválido se aparta con su motivo en quarantine/{caso}/records.jsonl, se cuenta y se puede reprocesar · duplicados · eventos tardíos · esquema en evolución</text>
+    <rect x="24" y="528" width="1392" height="58" rx="10" fill="#E4EAF0" stroke="#52687F" stroke-width="1.4"/>
+    <rect x="24" y="528" width="7" height="58" rx="3.5" fill="#52687F"/>
+    <text x="48" y="553" font-size="15.5" font-weight="700" fill="#273E55">Controles transversales — se aplican en todas las etapas</text>
+    <text x="48" y="573" font-size="13.5" fill="#44586C">Contrato · calidad · catálogo · linaje · checkpoints · watermark · idempotencia · auditoría · seguridad · recuperación — y la regla que gobierna todo: lo simulado se declara como simulado</text>
+  </g>
+</svg>
