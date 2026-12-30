@@ -11,7 +11,7 @@ uv run --with boto3 python optional/real_connectors.py s3 runs/real/silver/11/pa
 |---|---|---|
 | S3 o MinIO | S3_BUCKET precreado, S3_ENDPOINT para MinIO, credenciales estándar SDK AWS en entorno | `uv run --with boto3 python optional/real_connectors.py s3 runs/real/silver/11/part.parquet` |
 | Kafka | KAFKA_BOOTSTRAP_SERVERS, broker de desarrollo autenticado/red aislada según configuración; permisos para crear tópico | `uv run --with confluent-kafka python optional/real_connectors.py kafka runs/real/bronze/11/records.jsonl` |
-| MQTT | MQTT_HOST, MQTT_PORT, MQTT_USER/PASSWORD si procede, MQTT_TLS=1 para TLS | `uv run --with 'paho-mqtt>=2' python optional/real_connectors.py mqtt runs/real/bronze/11/records.jsonl` |
+| MQTT | MQTT_HOST, MQTT_PORT, MQTT_USER/PASSWORD si procede, MQTT_TLS=1 para TLS | `uv run --with 'paho-mqtt>=2.2.0' python optional/real_connectors.py mqtt runs/real/bronze/11/records.jsonl` |
 | Delta Lake | DELTA_PATH nuevo o destino generado | `uv run --with deltalake python optional/real_connectors.py delta runs/real/silver/07/part.parquet` |
 | DuckDB | motor embebido | `uv run --with duckdb python optional/real_connectors.py duckdb runs/real/silver/11/part.parquet` |
 | PostgreSQL | POSTGRES_DSN de laboratorio, permiso TEMP | `uv run --with 'psycopg[binary]' python optional/real_connectors.py postgres runs/real/silver/07/part.parquet` |
