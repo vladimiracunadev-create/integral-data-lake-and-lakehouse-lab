@@ -37,4 +37,4 @@ Primera versión pública.
 - Todos los datos son sintéticos y el escenario de transporte público es ficticio.
 - El laboratorio no implementa CDC nativa del WAL, un broker distribuido, tablas transaccionales Delta/Iceberg/Hudi ni IAM real: esos mecanismos están simulados localmente y se declaran como tales.
 
-[0.1.0]: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/releases/tag/v0.1.0
+[0.1.0]: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/tree/main
