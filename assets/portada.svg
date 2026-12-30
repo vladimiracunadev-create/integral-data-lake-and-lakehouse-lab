@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Integral Data Lake and Lakehouse Lab</title>
+  <desc id="d">Portada: 23 casos de ingeniería de datos con instancia DEMO y REAL, arquitectura Medallion Raw, Bronze, Silver y Gold, 31 esquemas SVG y 8 pruebas reproducibles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#13385c"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/><stop offset="1" stop-color="#0ea5e9" stop-opacity=".25"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+
+  <!-- Capas Medallion apiladas sobre un lago -->
+  <g transform="translate(92 96)">
+    <g fill="none" stroke-width="5" stroke-linejoin="round">
+      <path d="M14 14h252l26 26H40Z" fill="#b45309" stroke="#f59e0b"/>
+      <path d="M28 58h252l26 26H54Z" fill="#475569" stroke="#cbd5e1"/>
+      <path d="M42 102h252l26 26H68Z" fill="#a16207" stroke="#facc15"/>
+    </g>
+    <path d="M10 170q75-26 146 0t146 0v46q-75 26-146 0T10 216Z" fill="url(#lake)"/>
+    <g font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#e2e8f0">
+      <text x="300" y="36">Bronze</text>
+      <text x="314" y="80">Silver</text>
+      <text x="328" y="124">Gold</text>
+    </g>
+  </g>
+
+  <text x="470" y="140" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">Integral Data Lake</text>
+  <text x="470" y="192" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">and Lakehouse Lab</text>
+  <text x="470" y="234" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#9fc6e8">Adquirir · Procesar · Gobernar · Almacenar · Explotar</text>
+
+  <g font-family="Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff">
+    <g transform="translate(540 330)"><text font-size="38" font-weight="700" fill="#38bdf8">23</text><text y="26" font-size="15">casos</text></g>
+    <g transform="translate(690 330)"><text font-size="38" font-weight="700" fill="#38bdf8">2</text><text y="26" font-size="15">instancias</text></g>
+    <g transform="translate(850 330)"><text font-size="38" font-weight="700" fill="#38bdf8">31</text><text y="26" font-size="15">esquemas</text></g>
+    <g transform="translate(1010 330)"><text font-size="38" font-weight="700" fill="#38bdf8">8</text><text y="26" font-size="15">pruebas</text></g>
+  </g>
+</svg>

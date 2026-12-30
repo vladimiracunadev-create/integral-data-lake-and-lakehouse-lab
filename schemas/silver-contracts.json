@@ -1,0 +1,132 @@
+{
+  "fare_payments": {
+    "version": "1.0",
+    "logical_key": "payment_id",
+    "fields": [
+      {
+        "name": "payment_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "card_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "route_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "paid_at",
+        "arrow_type": "timestamp[us, tz=UTC]",
+        "required_by_validator": true
+      },
+      {
+        "name": "amount_clp",
+        "arrow_type": "int64",
+        "required_by_validator": true
+      }
+    ]
+  },
+  "observations": {
+    "version": "1.0",
+    "logical_key": "observation_id",
+    "fields": [
+      {
+        "name": "observation_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "route_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "observed_at",
+        "arrow_type": "timestamp[us, tz=UTC]",
+        "required_by_validator": true
+      },
+      {
+        "name": "occupancy",
+        "arrow_type": "int64",
+        "required_by_validator": true
+      }
+    ]
+  },
+  "cards": {
+    "version": "1.0",
+    "logical_key": "card_id",
+    "fields": [
+      {
+        "name": "card_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "status",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "last_seq",
+        "arrow_type": "int64",
+        "required_by_validator": true
+      }
+    ]
+  },
+  "boardings": {
+    "version": "1.0",
+    "logical_key": "event_id",
+    "fields": [
+      {
+        "name": "event_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "route_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "event_time",
+        "arrow_type": "timestamp[us, tz=UTC]",
+        "required_by_validator": true
+      },
+      {
+        "name": "event_type",
+        "arrow_type": "string",
+        "required_by_validator": true
+      }
+    ]
+  },
+  "routes": {
+    "version": "1.0",
+    "logical_key": "route_id",
+    "fields": [
+      {
+        "name": "route_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "route_name",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "operator_id",
+        "arrow_type": "string",
+        "required_by_validator": true
+      },
+      {
+        "name": "active",
+        "arrow_type": "bool",
+        "required_by_validator": true
+      }
+    ]
+  }
+}

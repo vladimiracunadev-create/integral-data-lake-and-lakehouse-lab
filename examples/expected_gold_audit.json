@@ -1,0 +1,26 @@
+{
+  "gold_rows": 2,
+  "payments_without_current_card": 1,
+  "rows": [
+    {
+      "day": "2026-12-30",
+      "route_id": "R01",
+      "route_name": "Ruta Norte",
+      "payments": 2,
+      "revenue_clp": 1600,
+      "observations": 2,
+      "avg_occupancy": 25.0,
+      "accepted_boardings": 2
+    },
+    {
+      "day": "2026-12-30",
+      "route_id": "R02",
+      "route_name": "Ruta Centro actualizada",
+      "payments": 1,
+      "revenue_clp": 750,
+      "observations": 1,
+      "avg_occupancy": 12.0,
+      "accepted_boardings": 1
+    }
+  ]
+}

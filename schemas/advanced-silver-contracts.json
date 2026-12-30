@@ -1,0 +1,346 @@
+{
+  "07": [
+    {
+      "field": "order_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "segment",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "amount_clp",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "08": [
+    {
+      "field": "id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "severity",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "09": [
+    {
+      "field": "id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "route_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "type",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "10": [
+    {
+      "field": "id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "updated_at",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "11": [
+    {
+      "field": "event_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "device_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "temperature_c",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "event_time",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "12": [
+    {
+      "field": "key",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "rows",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "sha256",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "bytes",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "13": [
+    {
+      "field": "version",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "rows",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "total_clp",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "sha256",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "14": [
+    {
+      "field": "payment_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "card_token",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "amount_clp",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "15": [
+    {
+      "field": "task",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "attempt",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "status",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "16": [
+    {
+      "field": "route_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "route_name",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "payments",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "revenue_clp",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "17": [
+    {
+      "field": "day",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "actual",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "prediction",
+      "type": "double",
+      "nullable_physical": true
+    },
+    {
+      "field": "absolute_error",
+      "type": "double",
+      "nullable_physical": true
+    }
+  ],
+  "18": [
+    {
+      "field": "doc_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "page",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "text",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "raw_path",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "19": [
+    {
+      "field": "doc_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "page",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "score",
+      "type": "double",
+      "nullable_physical": true
+    },
+    {
+      "field": "excerpt",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "raw_path",
+      "type": "string",
+      "nullable_physical": true
+    }
+  ],
+  "20": [
+    {
+      "field": "stop_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "route_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "lon",
+      "type": "double",
+      "nullable_physical": true
+    },
+    {
+      "field": "lat",
+      "type": "double",
+      "nullable_physical": true
+    }
+  ],
+  "21": [
+    {
+      "field": "route_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "revenue_clp",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "payments",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "22": [
+    {
+      "field": "request_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "status",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "latency_ms",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ],
+  "23": [
+    {
+      "field": "route_id",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "route_name",
+      "type": "string",
+      "nullable_physical": true
+    },
+    {
+      "field": "payments",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "revenue_clp",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "stops",
+      "type": "int64",
+      "nullable_physical": true
+    },
+    {
+      "field": "open_alerts",
+      "type": "int64",
+      "nullable_physical": true
+    }
+  ]
+}

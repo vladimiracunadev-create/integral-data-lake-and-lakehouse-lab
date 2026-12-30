@@ -1,0 +1,1 @@
+{"baseline_last_train_mae": 14, "evaluation": "fixed temporal holdout; no testing data used for fit", "mae": 3.63, "model": "OLS trend", "parameters": {"intercept": 108.55555555555556, "slope": 2.9166666666666665}, "split_day": "2026-01-10"}

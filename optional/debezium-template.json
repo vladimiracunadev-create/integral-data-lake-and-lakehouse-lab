@@ -1,0 +1,17 @@
+{
+  "name": "learning-cards",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "<database-host>",
+    "database.port": "5432",
+    "database.user": "<replication-user>",
+    "database.password": "<secret-provided-securely>",
+    "database.dbname": "<lab-database>",
+    "topic.prefix": "learning",
+    "plugin.name": "pgoutput",
+    "slot.name": "learning_cards_slot",
+    "publication.name": "learning_cards_publication",
+    "table.include.list": "public.lab_cards",
+    "snapshot.mode": "initial"
+  }
+}

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Empieza aquí
+    url: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/blob/main/docs/EMPIEZA-AQUI.md
+    about: Orientación y rutas de estudio antes de abrir un issue.
+  - name: Instalación y problemas frecuentes
+    url: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/blob/main/INSTALL.md
+    about: Requisitos, comandos y errores habituales.
+  - name: Estado honesto del laboratorio
+    url: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/blob/main/docs/ESTADO.md
+    about: Qué es auténtico, qué está simulado y qué no se garantiza.
+  - name: Reporte de seguridad
+    url: https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab/security/policy
+    about: No publiques detalles sensibles; sigue SECURITY.md.

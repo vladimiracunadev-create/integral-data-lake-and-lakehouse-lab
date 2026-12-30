@@ -1,0 +1,6 @@
+route_id,route_name,payments,revenue_clp,stops,open_alerts
+R01,Recorrido 1,60,46500,20,48
+R02,Recorrido 2 actualizado,60,46500,20,2
+R03,Recorrido 3,60,46500,20,1
+R04,Recorrido 4,60,46500,20,0
+R05,Recorrido 5,60,46500,20,0

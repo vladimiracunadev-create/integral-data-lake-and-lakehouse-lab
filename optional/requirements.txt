@@ -1,0 +1,8 @@
+# Instalar únicamente las dependencias del conector que se desea experimentar.
+boto3
+confluent-kafka
+paho-mqtt>=2
+deltalake
+duckdb
+psycopg[binary]
+fastavro

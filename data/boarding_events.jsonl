@@ -1,0 +1,6 @@
+{"event_id":"E01","route_id":"R01","event_time":"2026-12-30T10:00:00Z","event_type":"boarding"}
+{"event_id":"E02","route_id":"R02","event_time":"2026-12-30T10:09:00Z","event_type":"boarding"}
+{"event_id":"E02","route_id":"R02","event_time":"2026-12-30T10:09:00Z","event_type":"boarding"}
+{"event_id":"E03","route_id":"R01","event_time":"2026-12-30T10:02:00Z","event_type":"boarding"}
+{"event_id":"E04","route_id":"R01","event_time":"2026-12-30T10:11:00Z","event_type":"boarding"}
+{"event_id":"E05","route_id":"R01","event_time":"invalid","event_type":"boarding"}

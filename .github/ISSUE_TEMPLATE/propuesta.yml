@@ -1,0 +1,55 @@
+name: 💡 Propuesta de caso, conector o mejora
+description: Sugerir un caso nuevo, un adaptador o un cambio de alcance.
+labels: ["propuesta"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de propuesta
+      options:
+        - Caso nuevo
+        - Adaptador o instancia externa
+        - Prueba adicional
+        - Mejora de documentación o esquema
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: ubicacion
+    attributes:
+      label: Ubicación arquitectónica
+      description: ¿A qué responsabilidad pertenece? ¿Amplía un caso existente o justifica uno nuevo?
+    validations:
+      required: true
+  - type: textarea
+    id: definicion
+    attributes:
+      label: Escenario y definición
+      description: Fuente, representación, protocolo, método de obtención, contrato, claves, volumen, frecuencia y grano.
+    validations:
+      required: true
+  - type: textarea
+    id: instancias
+    attributes:
+      label: Instancias DEMO y REAL
+      description: Qué se ejecutaría localmente y qué exigiría infraestructura externa.
+    validations:
+      required: true
+  - type: textarea
+    id: limites
+    attributes:
+      label: Límites y simulaciones
+      description: Qué quedaría simulado y qué garantía NO se puede ofrecer. Obligatorio.
+    validations:
+      required: true
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Compromisos
+      options:
+        - label: Usaría solo datos sintéticos
+          required: true
+        - label: Declararía explícitamente todo mecanismo simulado
+          required: true
+        - label: Leí AGENTS.md y CONTRIBUTING.md
+          required: true

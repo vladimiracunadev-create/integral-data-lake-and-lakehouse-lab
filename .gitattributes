@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.py text diff=python
+*.svg text
+*.xlsx binary
+*.pdf binary
+*.parquet binary
+*.sqlite binary
+*.zip binary
+*.png binary
+
+# Los CSV de referencia conservan sus bytes exactos (el pipeline escribe CRLF)
+*.csv -text

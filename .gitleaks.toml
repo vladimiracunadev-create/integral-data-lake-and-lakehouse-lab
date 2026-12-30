@@ -1,0 +1,13 @@
+title = "gitleaks — Integral Data Lake and Lakehouse Lab"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Cadenas de ejemplo en documentación y fixtures sintéticos; nunca secretos reales"
+paths = [
+  '''^optional/README\.md$''',
+  '''^optional/debezium-template\.json$''',
+  '''^docs/.*\.md$''',
+  '''^advanced_docs/.*\.md$''',
+]

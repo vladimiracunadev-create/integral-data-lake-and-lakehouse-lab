@@ -1,0 +1,109 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  laboratorio:
+    name: Ejecución y pruebas (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - name: Instalar dependencias
+        run: uv sync --python ${{ matrix.python }}
+      - name: Laboratorio base (casos 01-06)
+        run: uv run python -m lake_lab all
+      - name: Instancia DEMO (23 casos)
+        run: uv run python -m advanced_lab all --profile demo
+      - name: Instancia REAL local (23 casos)
+        run: uv run python -m advanced_lab all --profile real
+      - name: Pruebas del laboratorio base
+        run: uv run python -m unittest discover -s tests -v
+      - name: Pruebas del laboratorio integral
+        run: uv run python -m unittest discover -s advanced_tests -v
+      - name: Idempotencia (repetir no debe alterar los resultados)
+        run: |
+          cp runs/demo/gold/23-reconciliation.json /tmp/antes.json
+          uv run python -m advanced_lab all --profile demo
+          diff /tmp/antes.json runs/demo/gold/23-reconciliation.json
+      - name: Los resultados coinciden con los de referencia
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          fallos = []
+          for perfil in ("demo", "real"):
+              for nombre in ("23-reconciliation.json", "run-summary.json", "17-evaluation.json"):
+                  ref = pathlib.Path("examples") / perfil / nombre
+                  if not ref.exists():
+                      continue
+                  obt = pathlib.Path("runs") / perfil / ("" if nombre == "run-summary.json" else "gold") / nombre
+                  if json.loads(ref.read_text()) != json.loads(obt.read_text()):
+                      fallos.append(f"{obt} difiere de {ref}")
+          print("\n".join(fallos) if fallos else "Todos los resultados coinciden con examples/")
+          sys.exit(1 if fallos else 0)
+          PY
+
+  estructura:
+    name: Estructura y enlaces
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Enlaces internos, SVG y versión
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys, xml.dom.minidom
+          raiz = pathlib.Path(".")
+          errores = []
+
+          # 1. Los enlaces relativos de Markdown apuntan a algo que existe.
+          patron = re.compile(r"\[[^\]]*\]\(([^)\s#]+)(?:#[^)]*)?\)")
+          for md in raiz.rglob("*.md"):
+              if any(p in md.parts for p in (".git", ".venv", "runs", "lake")):
+                  continue
+              for destino in patron.findall(md.read_text(encoding="utf-8")):
+                  if destino.startswith(("http://", "https://", "mailto:")):
+                      continue
+                  if not (md.parent / destino).exists():
+                      errores.append(f"{md}: enlace roto -> {destino}")
+
+          # 2. Todos los SVG son XML bien formado.
+          for svg in raiz.rglob("*.svg"):
+              if ".git" in svg.parts:
+                  continue
+              try:
+                  xml.dom.minidom.parse(str(svg))
+              except Exception as e:
+                  errores.append(f"{svg}: SVG invalido -> {e}")
+
+          # 3. VERSION, pyproject.toml y CITATION.cff declaran la misma version.
+          version = (raiz / "VERSION").read_text().strip()
+          for archivo, patron_v in (("pyproject.toml", r'version\s*=\s*"([^"]+)"'),
+                                    ("CITATION.cff", r"^version:\s*(\S+)")):
+              hallado = re.search(patron_v, (raiz / archivo).read_text(), re.M)
+              if not hallado or hallado.group(1) != version:
+                  errores.append(f"{archivo}: version distinta de VERSION ({version})")
+
+          print("\n".join(errores) if errores else "Estructura, enlaces, SVG y version correctos")
+          sys.exit(1 if errores else 0)
+          PY
+
+  markdown:
+    name: Markdown (estructura)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: DavidAnson/markdownlint-cli2-action@v20
+        with:
+          globs: "**/*.md"

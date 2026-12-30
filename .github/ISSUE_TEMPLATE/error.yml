@@ -1,0 +1,47 @@
+name: 🐞 Error de ejecución o de contenido
+description: Un comando falla, un conteo no coincide o la documentación está equivocada.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Ejecución del pipeline (lake_lab o advanced_lab)
+        - Conteo o resultado que no coincide con la documentación
+        - Documentación, enlace o esquema
+        - Pruebas
+        - Conector opcional (optional/)
+        - Instalación
+    validations:
+      required: true
+  - type: input
+    id: comando
+    attributes:
+      label: Comando exacto
+      placeholder: uv run python -m advanced_lab 13 --profile real
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperabas y qué ocurrió
+      description: Incluye la salida relevante. Si es un conteo, indica el valor documentado y el obtenido.
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Entorno
+      placeholder: "Python 3.12 · uv 0.9 · Debian 12"
+    validations:
+      required: true
+  - type: checkboxes
+    id: previos
+    attributes:
+      label: Antes de abrir el issue
+      options:
+        - label: Borré `runs/` y repetí el perfil completo
+        - label: Revisé INSTALL.md y las preguntas frecuentes
+        - label: No incluyo datos personales ni credenciales
+          required: true

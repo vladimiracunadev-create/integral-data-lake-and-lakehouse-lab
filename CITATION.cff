@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Si usas este laboratorio, cítalo así. El contenido es CC BY-NC-SA 4.0 y el código MIT."
+type: software
+title: "Integral Data Lake and Lakehouse Lab"
+abstract: "Laboratorio práctico de ingeniería y arquitectura de datos: 23 casos con instancia DEMO y REAL local ejecutables, arquitectura Medallion (Raw/Bronze/Silver/Gold), calidad, cuarentena, linaje, catálogo, lakehouse local, BI, ML, RAG, geodatos y observabilidad, sobre datos sintéticos de transporte público ficticio."
+authors:
+  - family-names: Acuña
+    given-names: Vladimir
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab"
+url: "https://github.com/vladimiracunadev-create/integral-data-lake-and-lakehouse-lab"
+keywords: [data-engineering, data-lake, lakehouse, medallion-architecture, etl, elt, cdc, parquet, data-quality, data-governance, education, spanish]

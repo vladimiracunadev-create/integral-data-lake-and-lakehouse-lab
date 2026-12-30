@@ -1,0 +1,3 @@
+day,route_id,route_name,payments,revenue_clp,observations,avg_occupancy,accepted_boardings
+2026-12-30,R01,Ruta Norte,2,1600,2,25.0,2
+2026-12-30,R02,Ruta Centro actualizada,1,750,1,12.0,1
