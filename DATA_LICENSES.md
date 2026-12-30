@@ -13,6 +13,7 @@ Inventario revisado el **2026-12-30**.
 | `advanced_data/docs/` | PDF y texto sintéticos de mantenimiento, operaciones y rutas (casos 18–19) | `CC BY-NC-SA 4.0` |
 | `schemas/*.json` | Contratos de esquema legibles, derivados del contrato ejecutable en Python | `CC BY-NC-SA 4.0` |
 | `examples/demo/`, `examples/real/` | Resultados de referencia obtenidos de ejecuciones reales del pipeline | `CC BY-NC-SA 4.0` |
+| `scripts/contenido.py` | Fuente de verdad del material didáctico de los 23 casos; incluye los registros de ejemplo de las simulaciones | `CC BY-NC-SA 4.0` (contenido) · `MIT` (código) |
 | `sql/gold.sql` | Consultas de integración y agregación | `MIT` (código) |
 
 Los datos de mayor volumen del perfil REAL (300 pagos, 400 eventos, 90 días de serie, 100 puntos geográficos, 240 registros de log) **se generan en tiempo de ejecución** dentro de `runs/real/` y no se versionan.

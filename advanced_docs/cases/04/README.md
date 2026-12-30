@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/04.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/04-stream.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/04-stream.pdf) · [simulación interactiva](../../../materiales/simulaciones/04-stream.html)
+
 ## Problema y alcance
 Eventos JSONL de validadores de bus.
 

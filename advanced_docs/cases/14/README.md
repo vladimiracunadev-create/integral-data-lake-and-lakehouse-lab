@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/14.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/14-gobierno.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/14-gobierno.pdf) · [simulación interactiva](../../../materiales/simulaciones/14-gobierno.html)
+
 ## Problema y alcance
 Pagos Silver; identificadores de tarjetas ficticias.
 

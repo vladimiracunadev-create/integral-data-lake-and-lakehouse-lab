@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/21.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/21-serving.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/21-serving.pdf) · [simulación interactiva](../../../materiales/simulaciones/21-serving.html)
+
 ## Problema y alcance
 KPIs Gold de rutas.
 

@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/15.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/15-orquestacion.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/15-orquestacion.pdf) · [simulación interactiva](../../../materiales/simulaciones/15-orquestacion.html)
+
 ## Problema y alcance
 Pedidos Silver; proceso de agregación en varias etapas.
 

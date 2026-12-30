@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/11.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/11-iot.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/11-iot.pdf) · [simulación interactiva](../../../materiales/simulaciones/11-iot.html)
+
 ## Problema y alcance
 Sensores sintéticos de temperatura de buses.
 

@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/02.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/02-api.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/02-api.pdf) · [simulación interactiva](../../../materiales/simulaciones/02-api.html)
+
 ## Problema y alcance
 API de ocupación con páginas JSON.
 

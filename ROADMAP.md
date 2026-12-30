@@ -4,6 +4,8 @@
 |---|---|---|
 | **0.1.0 — Laboratorio ejecutable** | 23 casos con DEMO y REAL local, 31 esquemas SVG, contratos, 8 pruebas, documentación y gobierno | ✅ |
 | **0.1.0 — Documentación de publicación** | Licenciamiento dual, auditoría, CI, guías de instalación, estado y preguntas frecuentes | ✅ |
+| **Material didáctico** | 23 fichas técnicas, 23 presentaciones, 23 guías PDF y 23 simulaciones interactivas, generadas desde una fuente única | ✅ |
+| **Sistema en funcionamiento** | Desplegar el laboratorio sobre infraestructura real y publicarlo en marcha, no sólo ejecutable en local | ⏳ |
 | **0.2 — Cobertura de pruebas** | Una prueba de idempotencia/replay y una negativa por caso avanzado, no solo por el integrador | ⏳ |
 | **0.3 — Verificación de los adaptadores externos** | Ejecutar y documentar con evidencia los 8 adaptadores de `optional/` (S3/MinIO, Kafka, MQTT, Delta, DuckDB, PostgreSQL, Avro/ORC, Ollama) | ⏳ |
 | **0.4 — CDC real** | Guía reproducible PostgreSQL + Debezium + Kafka ejecutada de extremo a extremo, contrastada con la simulación por *triggers* | ⏳ |

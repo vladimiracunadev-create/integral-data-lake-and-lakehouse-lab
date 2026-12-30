@@ -2,6 +2,25 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [No publicado]
+
+### Añadido
+
+**Material didáctico para los 23 casos (92 piezas)**
+- Fuente de verdad única en `scripts/contenido.py`: para cada caso, contenido, implementación paso a paso, software y hardware, puesta en marcha, problemas conocidos con su causa y su mitigación, tecnologías emergentes con su madurez, y migración a AWS, Azure y Google Cloud con pasos y advertencias.
+- **23 fichas técnicas** (`advanced_docs/cases/NN/ficha-tecnica.md`), generadas.
+- **23 presentaciones** `.pptx` de 13 diapositivas (`materiales/ppt/`), en la paleta de los esquemas del repositorio.
+- **23 guías PDF para novatos** de 7 páginas (`materiales/pdf/`), que explican desde cero sin dar nada por sabido.
+- **23 simulaciones interactivas** HTML autocontenidas (`materiales/simulaciones/`): cada registro recorre Raw, Bronze, Silver, cuarentena y Gold paso a paso, con narración del porqué y conteos que coinciden con la ejecución real.
+- Generadores `scripts/build_fichas.py`, `build_ppt.py`, `build_pdf.py`, `build_simulacion.py` y `build_all.py`, deterministas y verificados en CI.
+- Índice de materiales (`materiales/README.md`) y enlaces desde el README de cada caso, la ruta de 23 casos y el índice de documentación.
+- Nuevo trabajo de CI que regenera fichas y simulaciones, falla si hay diferencias sin regenerar y comprueba que existan las cuatro piezas de los 23 casos.
+- Grupo de dependencias `materiales` en `pyproject.toml` (python-pptx y reportlab), ajeno al laboratorio.
+
+### Notas
+- Cada ficha, presentación y guía declara explícitamente qué queda simulado en su caso.
+- El sistema en funcionamiento sobre infraestructura real sigue pendiente; ver [ROADMAP.md](ROADMAP.md).
+
 ## [0.1.0] — 2026-12-30
 
 Primera versión pública.

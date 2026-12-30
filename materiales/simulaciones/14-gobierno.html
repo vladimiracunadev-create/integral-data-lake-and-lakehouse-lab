@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caso 14 — Gobierno, seguridad y calidad · Simulación</title>
+<style>
+  :root{
+    --fondo:#F8FAFC; --tinta:#152B40; --suave:#52687F; --linea:#D7E0EA;
+    --origen:#375C99; --raw:#7A8CA0; --bronze:#9C552A; --silver:#52687F;
+    --gold:#916810; --consumo:#176B63; --alerta:#9C3434;
+    --origen-f:#EAF0FC; --raw-f:#EDF1F5; --bronze-f:#FAEEE2;
+    --silver-f:#E9EDF2; --gold-f:#FFF3CE; --consumo-f:#E4F4F0;
+    --alerta-f:#FDECEC; --banda-f:#E4EAF0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fondo);color:var(--tinta);
+       font:15px/1.5 Arial,Helvetica,sans-serif;padding:24px}
+  .hoja{max-width:1180px;margin:0 auto}
+  header{border-bottom:1.6px solid var(--linea);padding-bottom:14px;margin-bottom:20px}
+  .eti{font-size:12.5px;font-weight:700;letter-spacing:1.1px;color:var(--origen)}
+  h1{margin:6px 0 4px;font-size:27px}
+  .preg{color:var(--suave);font-size:16px;margin:0}
+  .barra{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+  button{font:600 14px Arial,Helvetica,sans-serif;padding:9px 17px;border-radius:9px;
+         border:1.4px solid var(--origen);background:var(--origen);color:#fff;cursor:pointer}
+  button.sec{background:transparent;color:var(--origen)}
+  button:disabled{opacity:.4;cursor:not-allowed}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+  .chip{flex:1;min-width:132px;border:1.4px solid var(--linea);border-radius:11px;
+        padding:10px 13px;background:#fff;transition:.25s}
+  .chip.on{box-shadow:0 0 0 2.5px rgba(55,92,153,.16)}
+  .chip b{display:block;font-size:11px;letter-spacing:.9px;color:var(--suave)}
+  .chip .n{font-size:26px;font-weight:700;line-height:1.15}
+  .c-raw{border-color:var(--raw)} .c-raw .n{color:var(--raw)}
+  .c-bronze{border-color:var(--bronze)} .c-bronze .n{color:var(--bronze)}
+  .c-silver{border-color:var(--silver)} .c-silver .n{color:var(--silver)}
+  .c-gold{border-color:var(--gold)} .c-gold .n{color:var(--gold)}
+  .c-alerta{border-color:var(--alerta)} .c-alerta .n{color:var(--alerta)}
+  .narra{border-left:5px solid var(--origen);background:var(--origen-f);
+         padding:13px 16px;border-radius:0 10px 10px 0;margin-bottom:18px;min-height:62px}
+  .narra b{display:block;margin-bottom:3px}
+  table{width:100%;border-collapse:collapse;background:#fff;
+        border:1.4px solid var(--linea);border-radius:11px;overflow:hidden}
+  th{background:var(--banda-f);text-align:left;padding:9px 11px;font-size:12.5px;
+     letter-spacing:.4px;border-bottom:1.4px solid var(--linea)}
+  td{padding:9px 11px;border-bottom:1px solid var(--linea);font-size:13.5px}
+  tr:last-child td{border-bottom:none}
+  tbody tr{opacity:.32;transition:.3s}
+  tbody tr.vis{opacity:1}
+  tbody tr.ok{background:var(--silver-f)}
+  tbody tr.rechazado{background:var(--alerta-f)}
+  tbody tr.tardio{background:var(--gold-f)}
+  .marca{font-weight:700;font-size:12.5px;white-space:nowrap}
+  .m-ok{color:var(--consumo)} .m-rechazado{color:var(--alerta)} .m-tardio{color:var(--gold)}
+  .motivo{color:var(--suave);font-size:12.5px}
+  .mec{border:1.4px solid var(--bronze);background:var(--bronze-f);
+       border-radius:11px;padding:14px 17px;margin:18px 0}
+  .mec b{color:var(--bronze)}
+  .gold{margin-top:20px;border:1.4px solid var(--gold);background:var(--gold-f);
+        border-radius:11px;padding:15px 18px;display:none}
+  .gold.on{display:block}
+  .gold h2{margin:0 0 10px;font-size:17px;color:var(--gold)}
+  .gold table{border-color:var(--gold)}
+  .gold th{background:#fff9e6}
+  footer{margin-top:26px;padding-top:14px;border-top:1.4px solid var(--linea);
+         color:var(--suave);font-size:12.5px}
+  footer a{color:var(--origen)}
+  .aviso{border-left:5px solid var(--alerta);background:var(--alerta-f);
+         padding:12px 16px;border-radius:0 10px 10px 0;margin-top:18px;font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="hoja">
+<header>
+  <div class="eti">CASO 14 · GOBIERNO · SIMULACIÓN</div>
+  <h1>Gobierno, seguridad y calidad</h1>
+  <p class="preg">¿Quién puede ver qué, y cómo se demuestra de dónde viene el dato?</p>
+</header>
+
+<div class="barra">
+  <button id="paso">Paso siguiente</button>
+  <button id="auto" class="sec">Automático</button>
+  <button id="reset" class="sec">Reiniciar</button>
+</div>
+
+<div class="chips">
+  <div class="chip c-raw"   id="k-raw"><b>RAW</b><span class="n">0</span></div>
+  <div class="chip c-bronze" id="k-bronze"><b>BRONZE</b><span class="n">0</span></div>
+  <div class="chip c-silver" id="k-silver"><b>SILVER</b><span class="n">0</span></div>
+  <div class="chip c-alerta" id="k-cuarentena"><b>CUARENTENA</b><span class="n">0</span></div>
+  <div class="chip c-gold"  id="k-gold"><b>GOLD</b><span class="n">0</span></div>
+</div>
+
+<div class="narra" id="narra"><b>Paso 0 · Origen</b><span id="texto"></span></div>
+
+<table>
+  <thead><tr id="cabecera"></tr></thead>
+  <tbody id="filas"></tbody>
+</table>
+
+<div class="mec"><b>Seudonimización con HMAC.</b> El identificador de tarjeta se sustituye por su HMAC con clave: reproducible para unir, pero no reversible sin el secreto. No es anonimizar.</div>
+
+<div class="gold" id="gold">
+  <h2>Informe de calidad</h2>
+  <table>
+    <thead><tr id="gold-cabecera"></tr></thead>
+    <tbody id="gold-filas"></tbody>
+  </table>
+</div>
+
+<div class="aviso"><b>Qué está simulado.</b> El IAM está simulado: la política se evalúa en memoria y se registra la decisión, pero nada impide realmente el acceso al archivo. Un IAM real aplica permisos efectivos, audita y no se puede eludir leyendo el almacenamiento.</div>
+
+<footer>
+  <b>Integral Data Lake and Lakehouse Lab</b> — material educativo con datos sintéticos
+  y escenario de transporte ficticio.<br>
+  DEMO real: <code>uv run python -m advanced_lab 14 --profile demo</code> ·
+  <a href="../../advanced_docs/cases/14/ficha-tecnica.md">ficha técnica</a> ·
+  <a href="../pdf/14-gobierno.pdf">guía en PDF</a> ·
+  <a href="index.html">todas las simulaciones</a>
+</footer>
+</div>
+
+<script>
+const DATOS = {"campos": ["rol", "columna", "decisión", "regla de calidad"], "registros": [{"d": ["analista", "route_id", "permitido", "unicidad ✓"], "e": "ok", "m": ""}, {"d": ["analista", "amount_clp", "permitido", "no negativo ✓"], "e": "ok", "m": ""}, {"d": ["analista", "card_id", "seudonimizado", "—"], "e": "tardío", "m": "sólo ve el HMAC, nunca el original"}, {"d": ["auditor", "card_id", "permitido", "—"], "e": "ok", "m": ""}, {"d": ["invitado", "card_id", "denegado", "—"], "e": "rechazado", "m": "rol sin autorización"}], "gold": {"cabecera": ["Regla", "Resultado"], "filas": [["clave única", "cumple"], ["importe no negativo", "cumple"], ["linaje registrado", "sí"]]}};
+
+const $ = s => document.querySelector(s);
+const filas = $("#filas");
+let paso = 0, auto = null;
+
+function pinta(){
+  $("#cabecera").innerHTML =
+    DATOS.campos.map(c => "<th>" + c + "</th>").join("") +
+    "<th>Estado</th><th>Motivo</th>";
+  filas.innerHTML = DATOS.registros.map((r,i) =>
+    '<tr id="r'+i+'">' + r.d.map(v => "<td>" + v + "</td>").join("") +
+    '<td class="marca" id="m'+i+'"></td><td class="motivo" id="n'+i+'"></td></tr>'
+  ).join("");
+  $("#gold-cabecera").innerHTML = DATOS.gold.cabecera.map(c => "<th>"+c+"</th>").join("");
+  $("#gold-filas").innerHTML = DATOS.gold.filas.map(f =>
+    "<tr class='vis'>" + f.map(v => "<td>"+v+"</td>").join("") + "</tr>").join("");
+}
+
+function contador(id, n){ $("#k-"+id+" .n").textContent = n; }
+
+function resalta(id){
+  document.querySelectorAll(".chip").forEach(c => c.classList.remove("on"));
+  if (id) $("#k-"+id).classList.add("on");
+}
+
+function narra(titulo, texto){
+  $("#narra").innerHTML = "<b>" + titulo + "</b>" + texto;
+}
+
+const N = DATOS.registros.length;
+const PASOS = 3 + N + 1;   // origen, raw, bronze, un paso por registro, gold
+
+function aplica(){
+  const ok = DATOS.registros.filter(r => r.e === "ok").length;
+
+  if (paso === 0){
+    pinta();
+    [["raw",0],["bronze",0],["silver",0],["cuarentena",0],["gold",0]].forEach(([k,v])=>contador(k,v));
+    $("#gold").classList.remove("on");
+    resalta(null);
+    narra("Paso 0 · Origen",
+      "Estos son los " + N + " registros que llegan del sistema de origen. " +
+      "Antes de avanzar, intenta predecir cuántos llegarán a Silver y cuántos acabarán en cuarentena.");
+    return;
+  }
+  if (paso === 1){
+    document.querySelectorAll("#filas tr").forEach(t => t.classList.add("vis"));
+    contador("raw", N);
+    resalta("raw");
+    narra("Paso 1 · Raw",
+      "Raw conserva la captura íntegra: los " + N + " registros tal como llegaron, " +
+      "con su huella SHA-256. Todavía no se ha interpretado ni descartado nada. " +
+      "Esta copia es la que permite demostrar qué se recibió.");
+    return;
+  }
+  if (paso === 2){
+    contador("bronze", N);
+    resalta("bronze");
+    narra("Paso 2 · Bronze",
+      "Bronze interpreta cada registro y le añade su procedencia: de qué origen, de qué " +
+      "archivo y de qué posición salió. Siguen siendo " + N + ": aquí todavía no se valida nada.");
+    return;
+  }
+  if (paso <= 2 + N){
+    const i = paso - 3;
+    const r = DATOS.registros[i];
+    const clase = r.e === "tardío" ? "tardio" : r.e;
+    const fila = $("#r"+i);
+    fila.classList.add(clase);
+    $("#m"+i).textContent = r.e === "ok" ? "✓ Silver"
+                          : r.e === "rechazado" ? "✕ Cuarentena" : "⏱ Apartado";
+    $("#m"+i).className = "marca m-" + clase;
+    $("#n"+i).textContent = r.m || "cumple el contrato";
+
+    const hasta = DATOS.registros.slice(0, i+1);
+    contador("silver", hasta.filter(x => x.e === "ok").length);
+    contador("cuarentena", hasta.filter(x => x.e === "rechazado").length);
+    resalta(r.e === "ok" ? "silver" : r.e === "rechazado" ? "cuarentena" : "gold");
+    narra("Paso " + (i+3) + " · Silver · registro " + (i+1) + " de " + N,
+      r.e === "ok"
+        ? "Cumple el contrato: tipos correctos y clave válida. Pasa a Silver."
+        : r.e === "rechazado"
+          ? "No cumple: " + r.m + ". Va a cuarentena con el motivo escrito. No se pierde: se puede revisar y reprocesar."
+          : "Caso especial: " + r.m + ". Se aparta y se cuenta, en lugar de falsear el resultado.");
+    return;
+  }
+  contador("gold", DATOS.gold.filas.length);
+  resalta("gold");
+  $("#gold").classList.add("on");
+  narra("Paso final · Gold",
+    "De " + N + " registros de entrada, " + ok + " cumplieron el contrato y " +
+    (N-ok) + " se apartaron. Gold agrega lo válido al grano declarado y publica el producto. " +
+    "Ese es el recorrido completo de un dato.");
+}
+
+function siguiente(){
+  if (paso < PASOS - 1){ paso++; aplica(); }
+  if (paso >= PASOS - 1){ $("#paso").disabled = true; detener(); }
+}
+function detener(){
+  if (auto){ clearInterval(auto); auto = null; $("#auto").textContent = "Automático"; }
+}
+$("#paso").onclick = siguiente;
+$("#auto").onclick = () => {
+  if (auto) return detener();
+  $("#auto").textContent = "Pausar";
+  auto = setInterval(siguiente, 1500);
+};
+$("#reset").onclick = () => { detener(); paso = 0; $("#paso").disabled = false; aplica(); };
+
+aplica();
+</script>
+</body>
+</html>

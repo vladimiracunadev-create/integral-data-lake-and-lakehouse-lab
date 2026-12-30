@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/01.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/01-csv.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/01-csv.pdf) · [simulación interactiva](../../../materiales/simulaciones/01-csv.html)
+
 ## Problema y alcance
 Datos de pagos CSV exportados por recaudación.
 

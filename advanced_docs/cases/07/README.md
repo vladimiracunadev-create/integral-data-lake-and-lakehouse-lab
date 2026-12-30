@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/07.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/07-erp-crm.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/07-erp-crm.pdf) · [simulación interactiva](../../../materiales/simulaciones/07-erp-crm.html)
+
 ## Problema y alcance
 ERP con pedidos relacionales + CRM con clientes JSON anidado.
 

@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/18.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/18-documentos.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/18-documentos.pdf) · [simulación interactiva](../../../materiales/simulaciones/18-documentos.html)
+
 ## Problema y alcance
 PDF de mantenimiento/operación y archivo de texto.
 

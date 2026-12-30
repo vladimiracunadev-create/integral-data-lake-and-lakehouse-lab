@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/08.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/08-formatos.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/08-formatos.pdf) · [simulación interactiva](../../../materiales/simulaciones/08-formatos.html)
+
 ## Problema y alcance
 Socios entregan XML, TSV en ZIP y texto ancho fijo comprimido GZIP.
 

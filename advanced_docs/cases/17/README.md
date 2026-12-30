@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/17.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/17-ml.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/17-ml.pdf) · [simulación interactiva](../../../materiales/simulaciones/17-ml.html)
+
 ## Problema y alcance
 Serie temporal de demanda ficticia.
 

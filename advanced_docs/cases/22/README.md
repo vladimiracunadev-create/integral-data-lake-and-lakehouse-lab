@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/22.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/22-observabilidad.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/22-observabilidad.pdf) · [simulación interactiva](../../../materiales/simulaciones/22-observabilidad.html)
+
 ## Problema y alcance
 Logs JSONL simulados de solicitudes.
 

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulaciones · Integral Data Lake and Lakehouse Lab</title>
+<style>
+ body{margin:0;background:#F8FAFC;color:#152B40;
+      font:15px/1.55 Arial,Helvetica,sans-serif;padding:28px}
+ .hoja{max-width:1100px;margin:0 auto}
+ h1{font-size:28px;margin:0 0 6px}
+ p.sub{color:#52687F;margin:0 0 22px;font-size:16px}
+ table{width:100%;border-collapse:collapse;background:#fff;
+       border:1.4px solid #D7E0EA;border-radius:11px;overflow:hidden}
+ th{background:#E4EAF0;text-align:left;padding:10px 12px;font-size:12.5px;
+    letter-spacing:.4px;border-bottom:1.4px solid #D7E0EA}
+ td{padding:10px 12px;border-bottom:1px solid #D7E0EA;font-size:14px}
+ tr:last-child td{border-bottom:none}
+ a{color:#375C99;font-weight:600;text-decoration:none}
+ a:hover{text-decoration:underline}
+ footer{margin-top:24px;color:#52687F;font-size:12.5px}
+</style></head><body><div class="hoja">
+<h1>Simulaciones interactivas</h1>
+<p class="sub">Un archivo por caso. Se abren con doble clic: no necesitan servidor,
+instalación ni conexión. Cada una recorre paso a paso qué le ocurre a cada registro
+al pasar por Raw, Bronze, Silver, cuarentena y Gold.</p>
+<table>
+  <thead><tr><th>Nº</th><th>Caso</th><th>Familia</th><th>Qué responde</th></tr></thead>
+  <tbody>
+    <tr><td><b>01</b></td><td><a href="01-csv.html">Archivo CSV</a></td><td>Adquisición</td><td>¿Qué le pasa a cada fila del archivo?</td></tr>
+    <tr><td><b>02</b></td><td><a href="02-api.html">API REST paginada</a></td><td>Adquisición</td><td>¿Cómo se recorren las páginas sin perder ni repetir?</td></tr>
+    <tr><td><b>03</b></td><td><a href="03-cdc.html">SQL y captura de cambios (CDC)</a></td><td>Incremental</td><td>¿Cómo se reconstruye el estado actual desde los cambios?</td></tr>
+    <tr><td><b>04</b></td><td><a href="04-stream.html">Eventos y flujo continuo</a></td><td>Incremental</td><td>¿Qué pasa con un evento que llega tarde o repetido?</td></tr>
+    <tr><td><b>05</b></td><td><a href="05-excel.html">Excel y evolución de esquema</a></td><td>Almacenamiento</td><td>¿Cómo se unifican dos versiones de la misma planilla?</td></tr>
+    <tr><td><b>06</b></td><td><a href="06-integracion-sql.html">Integración SQL y capa Gold</a></td><td>Explotación</td><td>¿Por qué unir tablas de distinto grano multiplica los ingresos?</td></tr>
+    <tr><td><b>07</b></td><td><a href="07-erp-crm.html">ERP y CRM</a></td><td>Adquisición</td><td>¿Cómo se une el pedido del ERP con el cliente del CRM?</td></tr>
+    <tr><td><b>08</b></td><td><a href="08-formatos.html">Formatos y archivos comprimidos</a></td><td>Adquisición</td><td>¿Cómo se normalizan tres formatos distintos del mismo hecho?</td></tr>
+    <tr><td><b>09</b></td><td><a href="09-webhook.html">API con webhook firmado</a></td><td>Adquisición</td><td>¿Qué hace el receptor antes de aceptar un evento?</td></tr>
+    <tr><td><b>10</b></td><td><a href="10-sql-incremental.html">Extracción SQL incremental</a></td><td>Incremental</td><td>¿Por qué un cursor por fecha sola pierde filas?</td></tr>
+    <tr><td><b>11</b></td><td><a href="11-iot.html">IoT y mensajería</a></td><td>Incremental</td><td>¿Cómo se consume una cola sin perder ni repetir mensajes?</td></tr>
+    <tr><td><b>12</b></td><td><a href="12-object-storage.html">Object storage, particiones y compactación</a></td><td>Almacenamiento</td><td>¿Por qué el diseño de la clave decide el coste de la consulta?</td></tr>
+    <tr><td><b>13</b></td><td><a href="13-lakehouse.html">Lakehouse y versiones de tabla</a></td><td>Almacenamiento</td><td>¿Qué pasa cuando una corrección cambia los totales de ayer?</td></tr>
+    <tr><td><b>14</b></td><td><a href="14-gobierno.html">Gobierno, seguridad y calidad</a></td><td>Gobierno</td><td>¿Quién puede ver qué, y cómo se demuestra de dónde viene el dato?</td></tr>
+    <tr><td><b>15</b></td><td><a href="15-orquestacion.html">Orquestación y recuperación</a></td><td>Gobierno</td><td>¿Qué ocurre cuando una etapa del proceso falla?</td></tr>
+    <tr><td><b>16</b></td><td><a href="16-dwh-bi.html">Data Warehouse y BI</a></td><td>Explotación</td><td>¿Cómo se relacionan hechos y dimensiones sin romper el grano?</td></tr>
+    <tr><td><b>17</b></td><td><a href="17-ml.html">Machine learning sobre datos del lago</a></td><td>Explotación</td><td>¿Cómo se evita que el modelo mire el futuro?</td></tr>
+    <tr><td><b>18</b></td><td><a href="18-documentos.html">Documentos no estructurados</a></td><td>No tabular</td><td>¿Cómo se extrae texto sin perder de dónde salió?</td></tr>
+    <tr><td><b>19</b></td><td><a href="19-rag.html">Recuperación y RAG</a></td><td>No tabular</td><td>¿Cómo se recupera la evidencia y se cita la fuente?</td></tr>
+    <tr><td><b>20</b></td><td><a href="20-geodatos.html">Geodatos</a></td><td>No tabular</td><td>¿Por qué una parada acaba en mitad del océano?</td></tr>
+    <tr><td><b>21</b></td><td><a href="21-serving.html">Serving y reverse ETL</a></td><td>Explotación</td><td>¿Qué pasa si el volcado al CRM se ejecuta dos veces?</td></tr>
+    <tr><td><b>22</b></td><td><a href="22-observabilidad.html">Logs y observabilidad</a></td><td>Gobierno</td><td>¿Por qué la media de latencia engaña y el p95 no?</td></tr>
+    <tr><td><b>23</b></td><td><a href="23-integrador.html">Caso integrador: torre de control</a></td><td>Integración</td><td>¿Cómo se compone un producto sin multiplicar los hechos?</td></tr>
+  </tbody>
+</table>
+<footer><b>Integral Data Lake and Lakehouse Lab</b> — material educativo con datos
+sintéticos y escenario de transporte ficticio. Las simulaciones ilustran el mecanismo;
+el recorrido real se ejecuta con <code>uv run python -m advanced_lab all --profile demo</code>.</footer>
+</div></body></html>

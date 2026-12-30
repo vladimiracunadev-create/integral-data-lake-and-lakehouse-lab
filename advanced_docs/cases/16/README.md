@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/16.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/16-dwh-bi.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/16-dwh-bi.pdf) · [simulación interactiva](../../../materiales/simulaciones/16-dwh-bi.html)
+
 ## Problema y alcance
 Pagos y dimensión de rutas desde Parquet.
 

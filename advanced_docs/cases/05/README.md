@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/05.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/05-excel.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/05-excel.pdf) · [simulación interactiva](../../../materiales/simulaciones/05-excel.html)
+
 ## Problema y alcance
 Catálogo de rutas en hojas XLSX v1/v2.
 

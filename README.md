@@ -4,7 +4,7 @@
 
 ![Portada del laboratorio](assets/portada.svg)
 
-## **23 casos · 46 instancias ejecutables · 31 esquemas · 8 pruebas**
+## **23 casos · 46 instancias ejecutables · 31 esquemas · 92 materiales · 8 pruebas**
 
 **Laboratorio práctico de ingeniería y arquitectura de datos en español.** Recorre el camino completo de un dato —desde el sistema que lo produce hasta un producto analítico, un modelo o una API— sobre la arquitectura Medallion (Raw, Bronze, Silver, Gold), con calidad, cuarentena, linaje, catálogo y recuperación. Todo se ejecuta en una máquina, sin cloud, sin Docker y sin clúster.
 
@@ -15,6 +15,7 @@
 [![Casos](https://img.shields.io/badge/casos-23-13385c?style=for-the-badge)](advanced_docs/INDEX.md)
 [![Instancias](https://img.shields.io/badge/instancias-DEMO%20%2B%20REAL-38bdf8?style=for-the-badge)](docs/ESTADO.md)
 [![Esquemas](https://img.shields.io/badge/esquemas-31%20SVG-2e8b57?style=for-the-badge)](advanced_docs/diagrams/index.html)
+[![Materiales](https://img.shields.io/badge/materiales-PPT%20·%20PDF%20·%20simulación-9C552A?style=for-the-badge)](materiales/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-f59e0b?style=for-the-badge)](README.md)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -29,6 +30,7 @@
 [👋 Empieza aquí](docs/EMPIEZA-AQUI.md) ·
 [⚙️ Instalar](INSTALL.md) ·
 [🧭 Los 23 casos](advanced_docs/INDEX.md) ·
+[🎓 Materiales](materiales/README.md) ·
 [🖼️ Esquemas](advanced_docs/diagrams/index.html) ·
 [🗺️ Tecnologías](advanced_docs/TECNOLOGIAS.md) ·
 [🏛️ Arquitecturas](advanced_docs/ARQUITECTURAS.md) ·
@@ -93,6 +95,7 @@ Requisitos, alternativas sin `uv` y problemas frecuentes: [INSTALL.md](INSTALL.m
 | 📦 **Caso** | Un escenario de extremo a extremo, con esquema, código, datos y entregables | 23 |
 | 🔀 **Instancia** | DEMO trazable y REAL local funcional, por cada caso | 46 |
 | 🖼️ **Esquema** | Diagrama SVG de origen a consumidor, con sus controles | 31 |
+| 🎓 **Material didáctico** | Ficha técnica, presentación, guía PDF y simulación, por caso | 92 |
 | 📐 **Contrato** | Esquema Arrow ejecutable, con su reflejo legible en JSON | 2 registros |
 | 🔌 **Adaptador externo** | Conector a un servicio real que provisiona el estudiante | 8 |
 | ✅ **Prueba** | Conteos, contratos, idempotencia y reconciliación | 8 |
@@ -165,6 +168,24 @@ Guía completa: [BASE-LAB.md](BASE-LAB.md) · Antes de empezar: [fundamentos](do
 
 Los [8 adaptadores opcionales](optional/README.md) llevan un caso a S3/MinIO, Kafka, MQTT, Delta Lake, DuckDB, PostgreSQL, Avro/ORC u Ollama, más una guía de CDC con PostgreSQL + Debezium + Kafka. Requieren provisionar servicios, red aislada, datos ficticios y credenciales efímeras. **Nunca contra producción.**
 
+## 🎓 Materiales por caso
+
+Cada uno de los 23 casos trae, además de su recorrido y su esquema, **cuatro materiales
+generados desde una única fuente de verdad** ([`scripts/contenido.py`](scripts/contenido.py)),
+de modo que nunca se contradicen entre sí:
+
+| Material | Qué contiene | Para quién |
+|---|---|---|
+| 📋 **[Ficha técnica](advanced_docs/cases/01/ficha-tecnica.md)** | Contenido, implementación paso a paso, tecnologías (software y hardware), puesta en marcha, problemas conocidos, tecnologías nuevas y migración a AWS, Azure y GCP | Quien ya programa |
+| 📊 **[Presentación](materiales/ppt/01-csv.pptx)** | 13 diapositivas con esa misma estructura, listas para clase | Quien enseña |
+| 📕 **[Guía PDF](materiales/pdf/01-csv.pdf)** | 7 páginas que explican desde cero, sin dar nada por sabido | Quien empieza |
+| 🧪 **[Simulación](materiales/simulaciones/01-csv.html)** | Página interactiva: cada registro recorre Raw → Bronze → Silver → cuarentena → Gold, paso a paso y con su motivo | Quien quiere verlo antes de ejecutarlo |
+
+Las simulaciones son **archivos HTML autocontenidos**: se abren con doble clic, sin
+servidor, sin instalación y sin conexión. Sus conteos coinciden con los de la ejecución real.
+
+→ **[Índice de materiales](materiales/README.md)** · **[Todas las simulaciones](materiales/simulaciones/index.html)**
+
 ## ✅ Verificación
 
 | Comprobación | Resultado |
@@ -175,6 +196,7 @@ Los [8 adaptadores opcionales](optional/README.md) llevan un caso a S3/MinIO, Ka
 | Pruebas del laboratorio integral | ✅ 2 en `OK` |
 | Idempotencia: repetir la ejecución | ✅ Sin cambios en los resultados |
 | Resultados frente a los de referencia | ✅ Coinciden con [`examples/`](examples/README.md) |
+| Materiales didácticos | ✅ 23 fichas, 23 PPT, 23 PDF y 23 simulaciones generados |
 | Adaptadores externos | ❌ No ejecutados en este entorno |
 
 ### El caso integrador

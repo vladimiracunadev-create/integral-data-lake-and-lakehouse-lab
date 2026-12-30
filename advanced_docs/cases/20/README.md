@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/20.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/20-geodatos.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/20-geodatos.pdf) · [simulación interactiva](../../../materiales/simulaciones/20-geodatos.html)
+
 ## Problema y alcance
 Puntos de paradas GeoJSON sintéticos.
 

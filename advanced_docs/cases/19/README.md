@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/19.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/19-rag.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/19-rag.pdf) · [simulación interactiva](../../../materiales/simulaciones/19-rag.html)
+
 ## Problema y alcance
 Documentos tipados de caso 18.
 

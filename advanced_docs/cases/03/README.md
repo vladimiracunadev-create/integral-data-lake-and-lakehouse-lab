@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/03.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/03-cdc.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/03-cdc.pdf) · [simulación interactiva](../../../materiales/simulaciones/03-cdc.html)
+
 ## Problema y alcance
 Tarjetas en base relacional SQLite con registro de cambios por triggers.
 

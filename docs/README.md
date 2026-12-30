@@ -23,6 +23,10 @@
 - [✅ Autoevaluación y proyecto final](../advanced_docs/EVALUACION.md)
 - [🖼️ Galería de 23 esquemas](../advanced_docs/diagrams/index.html)
 
+## Materiales por caso
+- [🎓 Índice de materiales](../materiales/README.md) — ficha, PPT, PDF y simulación de cada caso
+- [🧪 Simulaciones interactivas](../materiales/simulaciones/index.html) — HTML autocontenido, sin instalación
+
 ## Referencia técnica
 - [📐 Contratos de esquema](../schemas/README.md)
 - [🧪 Resultados de referencia](../examples/README.md)

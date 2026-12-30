@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/13.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/13-lakehouse.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/13-lakehouse.pdf) · [simulación interactiva](../../../materiales/simulaciones/13-lakehouse.html)
+
 ## Problema y alcance
 Pedidos Silver del ERP y corrección de negocio.
 

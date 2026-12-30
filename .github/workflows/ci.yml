@@ -99,6 +99,40 @@ jobs:
           sys.exit(1 if errores else 0)
           PY
 
+  materiales:
+    name: Material didáctico al día
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Regenerar fichas y simulaciones
+        run: |
+          python scripts/build_fichas.py
+          python scripts/build_simulacion.py
+      - name: No hay diferencias sin regenerar
+        run: git diff --exit-code --stat
+      - name: Existe el material de los 23 casos
+        run: |
+          python - <<'PY'
+          import pathlib, sys
+          sys.path.insert(0, "scripts")
+          from contenido import CASOS
+          faltan = []
+          for c in CASOS:
+              for sub, ext in (("ppt", "pptx"), ("pdf", "pdf"), ("simulaciones", "html")):
+                  ruta = pathlib.Path("materiales") / sub / f"{c.ident}.{ext}"
+                  if not ruta.exists() or ruta.stat().st_size == 0:
+                      faltan.append(str(ruta))
+              ficha = pathlib.Path("advanced_docs/cases") / c.num / "ficha-tecnica.md"
+              if not ficha.exists():
+                  faltan.append(str(ficha))
+          print("\n".join(faltan) if faltan else
+                f"{len(CASOS)} casos con ficha, PPT, PDF y simulación")
+          sys.exit(1 if faltan else 0)
+          PY
+
   markdown:
     name: Markdown (estructura)
     runs-on: ubuntu-latest

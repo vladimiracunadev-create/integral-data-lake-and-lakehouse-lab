@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/23.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/23-integrador.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/23-integrador.pdf) · [simulación interactiva](../../../materiales/simulaciones/23-integrador.html)
+
 ## Problema y alcance
 Datos de recaudación, recorridos, incidentes, catálogos y paradas.
 

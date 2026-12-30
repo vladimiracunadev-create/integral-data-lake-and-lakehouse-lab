@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/12.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/12-object-storage.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/12-object-storage.pdf) · [simulación interactiva](../../../materiales/simulaciones/12-object-storage.html)
+
 ## Problema y alcance
 Telemetría Silver Parquet del caso 11.
 

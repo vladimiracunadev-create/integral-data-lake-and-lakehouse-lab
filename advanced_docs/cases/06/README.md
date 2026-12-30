@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/06.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/06-integracion-sql.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/06-integracion-sql.pdf) · [simulación interactiva](../../../materiales/simulaciones/06-integracion-sql.html)
+
 ## Problema y alcance
 Cinco fuentes Silver del laboratorio inicial.
 

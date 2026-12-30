@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/10.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/10-sql-incremental.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/10-sql-incremental.pdf) · [simulación interactiva](../../../materiales/simulaciones/10-sql-incremental.html)
+
 ## Problema y alcance
 Base SQLite operativa de activos con fechas que comparten timestamp.
 

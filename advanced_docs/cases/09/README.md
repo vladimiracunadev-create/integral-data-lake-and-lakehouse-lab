@@ -2,6 +2,8 @@
 
 ![Esquema de flujo](../../diagrams/09.svg)
 
+> **Materiales de este caso:** [ficha técnica](ficha-tecnica.md) · [presentación](../../../materiales/ppt/09-webhook.pptx) · [guía para novatos (PDF)](../../../materiales/pdf/09-webhook.pdf) · [simulación interactiva](../../../materiales/simulaciones/09-webhook.html)
+
 ## Problema y alcance
 Alertas operacionales recibidas por webhook y respuestas GraphQL/OData/SOAP.
 

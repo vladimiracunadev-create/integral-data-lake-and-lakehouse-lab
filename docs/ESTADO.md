@@ -11,7 +11,10 @@
 | `advanced_lab all --profile real` | ✅ 23 casos completos |
 | `unittest discover -s tests` | ✅ 6 pruebas, `OK` |
 | `unittest discover -s advanced_tests` | ✅ 2 pruebas, `OK` |
+| Generación del material didáctico | ✅ 23 fichas, 23 PPT, 23 PDF y 23 simulaciones |
+| Simulaciones frente a la ejecución real | ✅ Los conteos coinciden |
 | Adaptadores de `optional/` | ❌ **No ejecutados**: requieren servicios que no existen en este entorno |
+| Sistema desplegado en infraestructura real | ❌ **Pendiente**: el laboratorio se ejecuta en local |
 
 ## Qué es auténtico en la instancia REAL local
 
