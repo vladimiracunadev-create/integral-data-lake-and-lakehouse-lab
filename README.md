@@ -103,9 +103,9 @@ Requisitos, alternativas sin `uv` y problemas frecuentes: [INSTALL.md](INSTALL.m
 flowchart LR
     D["🔍 DEMO<br/>pocos registros<br/>pasos visibles"] --> R["⚙️ REAL local<br/>mayor volumen<br/>Parquet · SQLite · HTTP · PDF"]
     R --> E["🔌 REAL externa<br/>Kafka · Debezium · S3 · Delta<br/>la provisionas tú"]
-    style D fill:#0ea5e9,color:#fff
-    style R fill:#2e8b57,color:#fff
-    style E fill:#b45309,color:#fff
+    style D fill:#EAF0FC,stroke:#375C99,stroke-width:1.5px,color:#21354A
+    style R fill:#E4F4F0,stroke:#176B63,stroke-width:1.5px,color:#21354A
+    style E fill:#FAEEE2,stroke:#9C552A,stroke-width:1.5px,color:#21354A
 ```
 
 | Instancia | Qué hace | Estado |
@@ -126,30 +126,44 @@ Adquisición → Raw → Bronze → Silver → Gold → BI / API / ML / RAG
 
 ```mermaid
 flowchart TB
-    subgraph O["📥 Orígenes"]
-        O1["CSV · Excel"]:::src
-        O2["API · Webhook"]:::src
-        O3["SQL · CDC"]:::src
-        O4["Eventos · IoT"]:::src
-        O5["PDF · Geo · Logs"]:::src
-    end
-    O1 & O2 & O3 & O4 & O5 --> RAW["🗃️ Raw<br/>captura + sha256"]:::raw
-    RAW --> BRZ["🥉 Bronze<br/>registros + procedencia"]:::brz
-    BRZ --> SLV["🥈 Silver<br/>validado contra contrato"]:::slv
-    BRZ -. rechazos .-> Q["🚧 Cuarentena<br/>con motivo"]:::q
-    SLV --> GLD["🥇 Gold<br/>productos con grano"]:::gld
-    GLD --> C1["📊 BI · DWH"]:::use
-    GLD --> C2["🤖 ML · RAG"]:::use
+    O1["📄 CSV · Excel<br/>archivos y exportaciones"]:::src
+    O2["🌐 API JSON · webhook<br/>pull paginado y push firmado"]:::src
+    O3["🗄️ SQL · CDC<br/>extracción incremental"]:::src
+    O4["📡 Eventos · IoT<br/>colas y telemetría"]:::src
+    O5["📑 PDF · geodatos · logs<br/>datos no tabulares"]:::src
+
+    RAW["🗃️ Raw — captura íntegra<br/>sha256 · procedencia · recuperación"]:::raw
+    BRZ["🥉 Bronze — registros interpretados<br/>origen · ruta · posición · versión"]:::brz
+    SLV["🥈 Silver — validado contra contrato<br/>tipos · deduplicación · Parquet"]:::slv
+    GLD["🥇 Gold — productos de datos<br/>regla y grano declarados"]:::gld
+    Q["🚧 Cuarentena<br/>motivo · conteo · reproceso"]:::q
+
+    O1 & O2 & O3 & O4 & O5 --> RAW
+    RAW --> BRZ
+    BRZ --> SLV
+    SLV --> GLD
+    BRZ -. rechazos .-> Q
+    SLV -. rechazos .-> Q
+
+    GLD --> C1["📊 Data Warehouse · BI"]:::use
+    GLD --> C2["🤖 Machine learning · RAG"]:::use
     GLD --> C3["🔁 Serving · reverse ETL"]:::use
-    GOV["🏛️ Catálogo · linaje · políticas · auditoría"]:::gov -.-> RAW & BRZ & SLV & GLD
-    classDef src fill:#1e3a5f,color:#fff,stroke:#38bdf8
-    classDef raw fill:#334155,color:#fff
-    classDef brz fill:#b45309,color:#fff
-    classDef slv fill:#475569,color:#fff
-    classDef gld fill:#a16207,color:#fff
-    classDef q fill:#7f1d1d,color:#fff
-    classDef use fill:#0ea5e9,color:#fff
-    classDef gov fill:#14532d,color:#fff
+    GLD --> C4["🗼 Torre de control"]:::use
+
+    GOV["🏛️ Controles transversales — contrato · calidad · catálogo · linaje · checkpoints · watermark · idempotencia · auditoría · recuperación"]:::gov
+    GOV -.-> RAW
+    GOV -.-> BRZ
+    GOV -.-> SLV
+    GOV -.-> GLD
+
+    classDef src fill:#EAF0FC,stroke:#375C99,stroke-width:1.5px,color:#21354A
+    classDef raw fill:#EDF1F5,stroke:#7A8CA0,stroke-width:1.5px,color:#21354A
+    classDef brz fill:#FAEEE2,stroke:#9C552A,stroke-width:1.5px,color:#21354A
+    classDef slv fill:#E9EDF2,stroke:#52687F,stroke-width:1.5px,color:#21354A
+    classDef gld fill:#FFF3CE,stroke:#916810,stroke-width:1.5px,color:#21354A
+    classDef q fill:#FDECEC,stroke:#9C3434,stroke-width:1.5px,color:#21354A
+    classDef use fill:#E4F4F0,stroke:#176B63,stroke-width:1.5px,color:#21354A
+    classDef gov fill:#E4EAF0,stroke:#52687F,stroke-width:1.5px,color:#21354A
 ```
 
 ### Estructura de la salida

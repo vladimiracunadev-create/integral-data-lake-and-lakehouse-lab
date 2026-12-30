@@ -1,39 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
-  <title id="t">Integral Data Lake and Lakehouse Lab</title>
-  <desc id="d">Portada: 23 casos de ingeniería de datos con instancia DEMO y REAL, arquitectura Medallion Raw, Bronze, Silver y Gold, 31 esquemas SVG y 8 pruebas reproducibles.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="650" viewBox="0 0 1300 650" role="img" aria-labelledby="title desc">
+  <title id="title">Integral Data Lake and Lakehouse Lab</title>
+  <desc id="desc">Portada: recorrido completo de un dato desde los orígenes (archivos, API, CDC, eventos, documentos y logs) por las capas Raw, Bronze, Silver y Gold hasta los consumos (BI, machine learning, RAG, serving y reverse ETL), con cuarentena de rechazos y controles transversales. 23 casos, 46 instancias ejecutables, 31 esquemas y 8 pruebas.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#13385c"/>
-    </linearGradient>
-    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/><stop offset="1" stop-color="#0ea5e9" stop-opacity=".25"/>
-    </linearGradient>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8Z" fill="#52687F"/>
+    </marker>
+    <marker id="arq" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8Z" fill="#9C3434"/>
+    </marker>
   </defs>
-  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
 
-  <!-- Capas Medallion apiladas sobre un lago -->
-  <g transform="translate(92 96)">
-    <g fill="none" stroke-width="5" stroke-linejoin="round">
-      <path d="M14 14h252l26 26H40Z" fill="#b45309" stroke="#f59e0b"/>
-      <path d="M28 58h252l26 26H54Z" fill="#475569" stroke="#cbd5e1"/>
-      <path d="M42 102h252l26 26H68Z" fill="#a16207" stroke="#facc15"/>
+  <rect x="0.7" y="0.7" width="1298.6" height="648.6" rx="18" fill="#F8FAFC" stroke="#D7E0EA" stroke-width="1.4"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <!-- Encabezado -->
+    <text x="44" y="60" font-size="38" font-weight="700" fill="#152B40">Integral Data Lake and Lakehouse Lab</text>
+    <text x="44" y="92" font-size="18" fill="#52687F">Laboratorio ejecutable de ingeniería y arquitectura de datos · del sistema de origen al producto analítico</text>
+    <path d="M44 112 H1256" stroke="#D7E0EA" stroke-width="1.6"/>
+
+    <!-- Orígenes -->
+    <rect x="44" y="140" width="270" height="328" rx="12" fill="#EAF0FC" stroke="#375C99" stroke-width="1.4"/>
+    <rect x="44" y="140" width="8" height="328" rx="4" fill="#375C99"/>
+    <text x="68" y="176" font-size="20" font-weight="700" fill="#375C99">Orígenes</text>
+    <g font-size="14.5" fill="#21354A">
+      <text x="68" y="216">CSV · Excel · archivos</text>
+      <text x="68" y="256">API JSON · webhook firmado</text>
+      <text x="68" y="296">SQL · CDC incremental</text>
+      <text x="68" y="336">Eventos · IoT · colas</text>
+      <text x="68" y="376">PDF · texto · geodatos</text>
+      <text x="68" y="416">Logs · métricas · trazas</text>
     </g>
-    <path d="M10 170q75-26 146 0t146 0v46q-75 26-146 0T10 216Z" fill="url(#lake)"/>
-    <g font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#e2e8f0">
-      <text x="300" y="36">Bronze</text>
-      <text x="314" y="80">Silver</text>
-      <text x="328" y="124">Gold</text>
+
+    <!-- Capas -->
+    <g>
+      <rect x="352" y="140" width="340" height="70" rx="11" fill="#EDF1F5" stroke="#7A8CA0" stroke-width="1.4"/>
+      <rect x="352" y="140" width="8" height="70" rx="4" fill="#7A8CA0"/>
+      <text x="376" y="172" font-size="20" font-weight="700" fill="#51657A">Raw</text>
+      <text x="376" y="194" font-size="13.5" fill="#5E7183">captura íntegra · sha256 · procedencia</text>
     </g>
-  </g>
+    <g>
+      <rect x="352" y="226" width="340" height="70" rx="11" fill="#FAEEE2" stroke="#9C552A" stroke-width="1.4"/>
+      <rect x="352" y="226" width="8" height="70" rx="4" fill="#9C552A"/>
+      <text x="376" y="258" font-size="20" font-weight="700" fill="#9C552A">Bronze</text>
+      <text x="376" y="280" font-size="13.5" fill="#6B4328">registros interpretados · metadatos de origen</text>
+    </g>
+    <g>
+      <rect x="352" y="312" width="340" height="70" rx="11" fill="#E9EDF2" stroke="#52687F" stroke-width="1.4"/>
+      <rect x="352" y="312" width="8" height="70" rx="4" fill="#52687F"/>
+      <text x="376" y="344" font-size="20" font-weight="700" fill="#52687F">Silver</text>
+      <text x="376" y="366" font-size="13.5" fill="#44586C">validado contra contrato · Parquet</text>
+    </g>
+    <g>
+      <rect x="352" y="398" width="340" height="70" rx="11" fill="#FFF3CE" stroke="#916810" stroke-width="1.4"/>
+      <rect x="352" y="398" width="8" height="70" rx="4" fill="#916810"/>
+      <text x="376" y="430" font-size="20" font-weight="700" fill="#916810">Gold</text>
+      <text x="376" y="452" font-size="13.5" fill="#6B4E0C">productos con regla y grano declarados</text>
+    </g>
 
-  <text x="470" y="140" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">Integral Data Lake</text>
-  <text x="470" y="192" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">and Lakehouse Lab</text>
-  <text x="470" y="234" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#9fc6e8">Adquirir · Procesar · Gobernar · Almacenar · Explotar</text>
+    <!-- Flujo -->
+    <g stroke="#52687F" stroke-width="2.4" fill="none" marker-end="url(#ar)">
+      <path d="M318 175 H346"/>
+      <path d="M522 212 V222"/>
+      <path d="M522 298 V308"/>
+      <path d="M522 384 V394"/>
+      <path d="M696 433 H724"/>
+    </g>
 
-  <g font-family="Helvetica,Arial,sans-serif" text-anchor="middle" fill="#fff">
-    <g transform="translate(540 330)"><text font-size="38" font-weight="700" fill="#38bdf8">23</text><text y="26" font-size="15">casos</text></g>
-    <g transform="translate(690 330)"><text font-size="38" font-weight="700" fill="#38bdf8">2</text><text y="26" font-size="15">instancias</text></g>
-    <g transform="translate(850 330)"><text font-size="38" font-weight="700" fill="#38bdf8">31</text><text y="26" font-size="15">esquemas</text></g>
-    <g transform="translate(1010 330)"><text font-size="38" font-weight="700" fill="#38bdf8">8</text><text y="26" font-size="15">pruebas</text></g>
+    <!-- Consumos -->
+    <rect x="730" y="140" width="270" height="328" rx="12" fill="#E4F4F0" stroke="#176B63" stroke-width="1.4"/>
+    <rect x="730" y="140" width="8" height="328" rx="4" fill="#176B63"/>
+    <text x="754" y="176" font-size="20" font-weight="700" fill="#176B63">Consumos</text>
+    <g font-size="14.5" fill="#21354A">
+      <text x="754" y="216">Data Warehouse · BI</text>
+      <text x="754" y="256">Machine learning</text>
+      <text x="754" y="296">Recuperación RAG</text>
+      <text x="754" y="336">API · serving local</text>
+      <text x="754" y="376">Reverse ETL</text>
+      <text x="754" y="416">Torre de control</text>
+    </g>
+
+    <!-- Cifras -->
+    <rect x="1030" y="140" width="226" height="328" rx="12" fill="#F1F5F9" stroke="#52687F" stroke-width="1.4"/>
+    <rect x="1030" y="140" width="8" height="328" rx="4" fill="#52687F"/>
+    <text x="1054" y="176" font-size="20" font-weight="700" fill="#52687F">El laboratorio</text>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="1054" y="232" font-size="31" font-weight="700" fill="#375C99">23</text>
+      <text x="1104" y="232" font-size="14.5" fill="#21354A">casos</text>
+      <text x="1054" y="292" font-size="31" font-weight="700" fill="#176B63">46</text>
+      <text x="1104" y="285" font-size="14.5" fill="#21354A">instancias</text>
+      <text x="1104" y="303" font-size="13" fill="#52687F">DEMO + REAL</text>
+      <text x="1054" y="352" font-size="31" font-weight="700" fill="#9C552A">31</text>
+      <text x="1104" y="352" font-size="14.5" fill="#21354A">esquemas SVG</text>
+      <text x="1054" y="412" font-size="31" font-weight="700" fill="#916810">8</text>
+      <text x="1092" y="412" font-size="14.5" fill="#21354A">pruebas</text>
+    </g>
+
+    <!-- Cuarentena -->
+    <rect x="44" y="496" width="1212" height="56" rx="10" fill="#FDECEC" stroke="#9C3434" stroke-width="1.4"/>
+    <rect x="44" y="496" width="8" height="56" rx="4" fill="#9C3434"/>
+    <text x="68" y="520" font-size="16" font-weight="700" fill="#9C3434">Rechazos → cuarentena</text>
+    <text x="68" y="540" font-size="14" fill="#6B2424">Nada se descarta en silencio: cada registro inválido se aparta con su motivo, se cuenta y se puede reprocesar · duplicados · eventos tardíos · esquema en evolución</text>
+    <g stroke="#9C3434" stroke-width="2.2" stroke-dasharray="5 4" fill="none">
+      <path d="M348 261 H334 V490" marker-end="url(#arq)"/>
+      <path d="M348 347 H334"/>
+    </g>
+    <text x="300" y="479" font-size="12.5" fill="#9C3434" text-anchor="end">rechazos</text>
+
+    <!-- Controles transversales -->
+    <rect x="44" y="568" width="1212" height="56" rx="10" fill="#E4EAF0" stroke="#52687F" stroke-width="1.4"/>
+    <rect x="44" y="568" width="8" height="56" rx="4" fill="#52687F"/>
+    <text x="68" y="592" font-size="16" font-weight="700" fill="#273E55">Controles transversales</text>
+    <text x="68" y="612" font-size="14" fill="#44586C">Contrato · calidad · catálogo · linaje · checkpoints · watermark · idempotencia · auditoría · seguridad · recuperación — y la regla que gobierna todo: lo simulado se declara como simulado</text>
   </g>
 </svg>
