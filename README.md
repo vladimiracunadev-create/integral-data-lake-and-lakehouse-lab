@@ -15,7 +15,7 @@
 [![Casos](https://img.shields.io/badge/casos-23-13385c?style=for-the-badge)](advanced_docs/INDEX.md)
 [![Instancias](https://img.shields.io/badge/instancias-DEMO%20%2B%20REAL-38bdf8?style=for-the-badge)](docs/ESTADO.md)
 [![Esquemas](https://img.shields.io/badge/esquemas-31%20SVG-2e8b57?style=for-the-badge)](advanced_docs/diagrams/index.html)
-[![Materiales](https://img.shields.io/badge/materiales-PPT%20·%20PDF%20·%20simulación-9C552A?style=for-the-badge)](materiales/README.md)
+[![Sitio](https://img.shields.io/badge/sitio-23%20casos%20en%20línea-375C99?style=for-the-badge)](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/)
 [![Idioma](https://img.shields.io/badge/idioma-español-f59e0b?style=for-the-badge)](README.md)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
@@ -29,8 +29,8 @@
 
 [👋 Empieza aquí](docs/EMPIEZA-AQUI.md) ·
 [⚙️ Instalar](INSTALL.md) ·
-[🧭 Los 23 casos](advanced_docs/INDEX.md) ·
-[🎓 Materiales](materiales/README.md) ·
+[🌐 **Sitio del laboratorio**](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/) ·
+[🧭 Los 23 casos](#️-los-23-casos) ·
 [🖼️ Esquemas](advanced_docs/diagrams/index.html) ·
 [🗺️ Tecnologías](advanced_docs/TECNOLOGIAS.md) ·
 [🏛️ Arquitecturas](advanced_docs/ARQUITECTURAS.md) ·
@@ -66,6 +66,85 @@ No se estudia memorizando un diagrama. Se estudia ejecutando el recorrido, abrie
 - 🗄️ **Almacenamiento:** Parquet con compresión `zstd`, particiones, compactación, versiones y snapshots.
 - 📈 **Explotación:** Data Warehouse, BI, machine learning con separación temporal, recuperación RAG, serving y reverse ETL.
 - 🔌 **Puente a producción:** 8 adaptadores para servicios reales que provisionas tú, con sus límites declarados.
+
+<!-- CASOS:INICIO -->
+
+## 🗂️ Los 23 casos
+
+Cada caso tiene **su propia página**, con el esquema, la simulación corriendo en el navegador, la ficha completa y los enlaces al PDF, la presentación y el código.
+
+> 🌐 **[Abrir el sitio del laboratorio](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/)** — ahí se ve todo sin descargar nada.
+
+### Adquisición
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **01** | **Archivo CSV** | Recaudación exporta un archivo delimitado con los pagos del día. Es el caso más común y el que enseña el… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/01-csv.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/01-csv.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/01-csv.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/01-csv.pptx) · [📋 ficha](advanced_docs/cases/01/ficha-tecnica.md) |
+| **02** | **API REST paginada** | Un servicio expone la ocupación de los buses en páginas JSON. Aquí el dato no llega: hay que ir a buscarlo,… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/02-api.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/02-api.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/02-api.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/02-api.pptx) · [📋 ficha](advanced_docs/cases/02/ficha-tecnica.md) |
+| **07** | **ERP y CRM** | Los pedidos están en el ERP, relacionales y normalizados; los clientes en el CRM, en JSON anidado. Integrarlos… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/07-erp-crm.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/07-erp-crm.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/07-erp-crm.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/07-erp-crm.pptx) · [📋 ficha](advanced_docs/cases/07/ficha-tecnica.md) |
+| **08** | **Formatos y archivos comprimidos** | Tres socios entregan lo mismo de tres maneras: XML, TSV dentro de un ZIP y texto de ancho fijo comprimido con… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/08-formatos.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/08-formatos.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/08-formatos.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/08-formatos.pptx) · [📋 ficha](advanced_docs/cases/08/ficha-tecnica.md) |
+| **09** | **API con webhook firmado** | En vez de preguntar cada cinco minutos si hay novedades, el proveedor avisa. Eso invierte la responsabilidad:… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/09-webhook.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/09-webhook.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/09-webhook.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/09-webhook.pptx) · [📋 ficha](advanced_docs/cases/09/ficha-tecnica.md) |
+
+### Incremental
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **03** | **SQL y captura de cambios (CDC)** | Las tarjetas viven en una base relacional que cambia a cada rato. Copiar la tabla entera cada noche no escala y… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/03-cdc.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/03-cdc.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/03-cdc.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/03-cdc.pptx) · [📋 ficha](advanced_docs/cases/03/ficha-tecnica.md) |
+| **04** | **Eventos y flujo continuo** | Los validadores de los buses emiten un evento por cada abordaje. Los eventos llegan desordenados, a veces… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/04-stream.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/04-stream.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/04-stream.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/04-stream.pptx) · [📋 ficha](advanced_docs/cases/04/ficha-tecnica.md) |
+| **10** | **Extracción SQL incremental** | Una base operativa de activos crece cada día. Releerla entera es caro y lento; releerla «desde la última fecha»… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/10-sql-incremental.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/10-sql-incremental.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/10-sql-incremental.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/10-sql-incremental.pptx) · [📋 ficha](advanced_docs/cases/10/ficha-tecnica.md) |
+| **11** | **IoT y mensajería** | Los buses llevan sensores de temperatura que emiten sin parar. El dato es pequeño pero constante, la red es… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/11-iot.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/11-iot.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/11-iot.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/11-iot.pptx) · [📋 ficha](advanced_docs/cases/11/ficha-tecnica.md) |
+
+### Almacenamiento
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **05** | **Excel y evolución de esquema** | El catálogo de rutas vive en una planilla que alguien mantiene a mano, y que ha cambiado de columnas entre… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/05-excel.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/05-excel.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/05-excel.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/05-excel.pptx) · [📋 ficha](advanced_docs/cases/05/ficha-tecnica.md) |
+| **12** | **Object storage, particiones y compactación** | La telemetría ya validada hay que guardarla de forma que se pueda consultar sin leerlo todo. Aquí se decide… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/12-object-storage.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/12-object-storage.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/12-object-storage.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/12-object-storage.pptx) · [📋 ficha](advanced_docs/cases/12/ficha-tecnica.md) |
+| **13** | **Lakehouse y versiones de tabla** | Negocio detecta que una corrección cambia los totales de ayer. ¿Se sobrescribe y se pierde lo anterior, o se… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/13-lakehouse.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/13-lakehouse.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/13-lakehouse.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/13-lakehouse.pptx) · [📋 ficha](advanced_docs/cases/13/ficha-tecnica.md) |
+
+### Explotación
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **06** | **Integración SQL y capa Gold** | Cinco fuentes ya validadas tienen que convertirse en una tabla que alguien pueda leer y creer. Aquí está el… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/06-integracion-sql.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/06-integracion-sql.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/06-integracion-sql.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/06-integracion-sql.pptx) · [📋 ficha](advanced_docs/cases/06/ficha-tecnica.md) |
+| **16** | **Data Warehouse y BI** | El dato ya está limpio, pero una tabla no es un informe. Aquí se modela en estrella —hechos y dimensiones—, se… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/16-dwh-bi.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/16-dwh-bi.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/16-dwh-bi.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/16-dwh-bi.pptx) · [📋 ficha](advanced_docs/cases/16/ficha-tecnica.md) |
+| **17** | **Machine learning sobre datos del lago** | Con el histórico de demanda se ajusta un modelo y se predicen los días siguientes. Lo importante aquí no es el… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/17-ml.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/17-ml.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/17-ml.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/17-ml.pptx) · [📋 ficha](advanced_docs/cases/17/ficha-tecnica.md) |
+| **21** | **Serving y reverse ETL** | Los indicadores ya calculados tienen que volver a los sistemas operacionales donde se usan: el CRM, una API, un… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/21-serving.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/21-serving.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/21-serving.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/21-serving.pptx) · [📋 ficha](advanced_docs/cases/21/ficha-tecnica.md) |
+
+### Gobierno
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **14** | **Gobierno, seguridad y calidad** | Los pagos llevan identificadores de tarjeta. ¿Quién puede verlos? ¿De dónde salió esta tabla? ¿Cumple sus… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/14-gobierno.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/14-gobierno.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/14-gobierno.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/14-gobierno.pptx) · [📋 ficha](advanced_docs/cases/14/ficha-tecnica.md) |
+| **15** | **Orquestación y recuperación** | Un proceso de varias etapas falla en la segunda. ¿Se repite todo? ¿Se queda a medias? ¿Alguien se entera?… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/15-orquestacion.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/15-orquestacion.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/15-orquestacion.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/15-orquestacion.pptx) · [📋 ficha](advanced_docs/cases/15/ficha-tecnica.md) |
+| **22** | **Logs y observabilidad** | La propia plataforma de datos genera datos: registros de solicitudes, latencias y errores. Tratarlos como un… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/22-observabilidad.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/22-observabilidad.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/22-observabilidad.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/22-observabilidad.pptx) · [📋 ficha](advanced_docs/cases/22/ficha-tecnica.md) |
+
+### No tabular
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **18** | **Documentos no estructurados** | Los manuales de mantenimiento y los partes de operación son PDF y texto. No tienen filas ni columnas, pero… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/18-documentos.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/18-documentos.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/18-documentos.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/18-documentos.pptx) · [📋 ficha](advanced_docs/cases/18/ficha-tecnica.md) |
+| **19** | **Recuperación y RAG** | Alguien pregunta en lenguaje corriente y el sistema debe encontrar los párrafos pertinentes del corpus y… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/19-rag.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/19-rag.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/19-rag.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/19-rag.pptx) · [📋 ficha](advanced_docs/cases/19/ficha-tecnica.md) |
+| **20** | **Geodatos** | Las paradas tienen coordenadas. Parece una tabla con dos números más, pero no lo es: el orden de los ejes, el… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/20-geodatos.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/20-geodatos.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/20-geodatos.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/20-geodatos.pptx) · [📋 ficha](advanced_docs/cases/20/ficha-tecnica.md) |
+
+### Integración
+
+| Nº | Caso | Qué resuelve | Página | Materiales |
+|---|---|---|---|---|
+| **23** | **Caso integrador: torre de control** | Todo lo anterior converge en un único producto por ruta: ingresos, incidentes, paradas y actividad. Es la… | [🌐 Ver caso](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/23-integrador.html) | [🧪 sim](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/23-integrador.html#simulacion) · [📕 pdf](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/pdf/23-integrador.pdf) · [📊 ppt](https://vladimiracunadev-create.github.io/integral-data-lake-and-lakehouse-lab/casos/ppt/23-integrador.pptx) · [📋 ficha](advanced_docs/cases/23/ficha-tecnica.md) |
+
+### Qué trae cada caso
+
+| Pieza | Qué es | Dónde se ve |
+|---|---|---|
+| 🖼️ **Esquema** | Diagrama de extremo a extremo, de origen a consumidor, con los controles de cada tramo | en la página del caso |
+| 🧪 **Simulación** | Interactiva: cada registro recorre Raw → Bronze → Silver → cuarentena → Gold, paso a paso y con su motivo | en la página del caso |
+| 📋 **Ficha técnica** | Contenido, implementación, software y hardware, puesta en marcha, problemas con causa y mitigación, tecnologías nuevas y migración a AWS, Azure y GCP | en la página del caso y en Markdown |
+| 📕 **Guía PDF** | 7 páginas que explican desde cero, para quien empieza | PDF |
+| 📊 **Presentación** | 13 diapositivas con la misma estructura, para clase | PPTX |
+| ▶️ **DEMO y REAL** | Dos instancias ejecutables, con sus conteos verificados | línea de comandos |
+
+<!-- CASOS:FIN -->
 
 ## 🚀 Comenzar
 
@@ -167,24 +246,6 @@ Guía completa: [BASE-LAB.md](BASE-LAB.md) · Antes de empezar: [fundamentos](do
 ### Ruta de infraestructura — servicios reales
 
 Los [8 adaptadores opcionales](optional/README.md) llevan un caso a S3/MinIO, Kafka, MQTT, Delta Lake, DuckDB, PostgreSQL, Avro/ORC u Ollama, más una guía de CDC con PostgreSQL + Debezium + Kafka. Requieren provisionar servicios, red aislada, datos ficticios y credenciales efímeras. **Nunca contra producción.**
-
-## 🎓 Materiales por caso
-
-Cada uno de los 23 casos trae, además de su recorrido y su esquema, **cuatro materiales
-generados desde una única fuente de verdad** ([`scripts/contenido.py`](scripts/contenido.py)),
-de modo que nunca se contradicen entre sí:
-
-| Material | Qué contiene | Para quién |
-|---|---|---|
-| 📋 **[Ficha técnica](advanced_docs/cases/01/ficha-tecnica.md)** | Contenido, implementación paso a paso, tecnologías (software y hardware), puesta en marcha, problemas conocidos, tecnologías nuevas y migración a AWS, Azure y GCP | Quien ya programa |
-| 📊 **[Presentación](materiales/ppt/01-csv.pptx)** | 13 diapositivas con esa misma estructura, listas para clase | Quien enseña |
-| 📕 **[Guía PDF](materiales/pdf/01-csv.pdf)** | 7 páginas que explican desde cero, sin dar nada por sabido | Quien empieza |
-| 🧪 **[Simulación](materiales/simulaciones/01-csv.html)** | Página interactiva: cada registro recorre Raw → Bronze → Silver → cuarentena → Gold, paso a paso y con su motivo | Quien quiere verlo antes de ejecutarlo |
-
-Las simulaciones son **archivos HTML autocontenidos**: se abren con doble clic, sin
-servidor, sin instalación y sin conexión. Sus conteos coinciden con los de la ejecución real.
-
-→ **[Índice de materiales](materiales/README.md)** · **[Todas las simulaciones](materiales/simulaciones/index.html)**
 
 ## ✅ Verificación
 

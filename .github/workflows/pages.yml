@@ -1,0 +1,64 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    name: Generar y publicar el sitio
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v7
+
+      - name: Generar presentaciones y guías PDF
+        run: |
+          uv run --with python-pptx python scripts/build_ppt.py
+          uv run --with reportlab python scripts/build_pdf.py
+
+      - name: Generar el sitio
+        run: python scripts/build_sitio.py
+
+      - name: Comprobar que no falta ninguna página
+        run: |
+          python - <<'PY'
+          import pathlib, sys
+          sys.path.insert(0, "scripts")
+          from contenido import CASOS
+          faltan = [str(p) for c in CASOS
+                    for p in (pathlib.Path("site/casos") / f"{c.ident}.html",
+                              pathlib.Path("site/casos/pdf") / f"{c.ident}.pdf",
+                              pathlib.Path("site/casos/ppt") / f"{c.ident}.pptx",
+                              pathlib.Path("site/casos/diagrams") / f"{c.num}.svg")
+                    if not p.exists() or p.stat().st_size == 0]
+          print("\n".join(faltan) if faltan else
+                f"sitio completo: {len(CASOS)} casos con página, PDF, PPT y esquema")
+          sys.exit(1 if faltan else 0)
+          PY
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: despliegue
+        uses: actions/deploy-pages@v4

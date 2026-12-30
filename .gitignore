@@ -6,3 +6,4 @@ lake/
 *.sqlite-shm
 runs/
 optional-output/
+site/
